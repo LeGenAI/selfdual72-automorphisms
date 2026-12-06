@@ -13,6 +13,9 @@ sh run_quick_checks.sh          # build + quick checks, about 3 minutes, prints 
 python3 -I verify_outputs.py    # recompute the totals of the paper from the recorded outputs, about 30 seconds
 ```
 
+`verify_outputs.py` needs numpy and about 2.6 GB of memory. With the large data present it takes about 90 seconds
+and about 6 GB.
+
 Notation: in this folder "the list" is the list of the 26,924,931 Hermitian self-dual [24,12,8] codes of
 Proposition 5.2 (one code per class under monomial equivalence), stored as `classes.bin` (2.5 GB, see
 [LARGE_DATA.md](LARGE_DATA.md)), and a code of the list is named by its index (position) in that file. The code
@@ -22,12 +25,12 @@ indices i with i >= partner(i).
 
 ## 1. Computational statements of Section 5 and where they come from
 
-| Statement in main.tex | Program | Input | Recorded output |
+| Statement of the paper | Program | Input | Recorded output |
 |---|---|---|---|
 | Prop. 5.2, Step 1: 578,446 Hermitian self-dual codes of length 22 with pairwise different canonical forms; mass = prod (2^(2i+1)+1); 377,014 with d = 6, 723 with d = 8 | The program that produced the list is **not included** (see Limitations). The list is, and Step 1 is rechecked from the list alone: `hermitian_universal_census.cpp` mode `canon` (canonical form, \|Mon\| and minimum weight; all codes but one, see section 4) and `verify_outputs.py` (Hermitian self-duality of every code, pairwise different keys, the mass) | `data/classification/h22_codes.txt.xz` (the list) | `data/classification/h22_canon.tsv.xz` (first 16 hex digits of the key, \|Mon\| and d of 578,445 codes, run of 6 December 2026); `h22_certificate.json` (certificate of the original classification) |
 | Prop. 5.2, Steps 2-3: the list has 26,924,931 codes with pairwise different canonical forms, each Hermitian self-dual with d = 8; the sum of 3^24 24!/\|Mon\| over the list equals the right-hand side of the mass formula | `scripts/classification/run_h24_fastlane.py` (driver), `src/hermitian_universal_census.cpp` modes `h24` and `h24exh` (extension of the length-22 codes by the functionals counted in N, canonical forms with Traces), `src/random_collector.cpp` (removes repeated keys, sums the mass) | the 377,737 codes of `h22_codes.txt.xz` with d >= 6, with N (`recomputed_parent_census.txt.xz`) and \|Mon\|; `verify_outputs.py` recomputes the right-hand side of the mass formula from them | `classes.bin` (large data); `data/classification/h24_summary.json`, `h24_run_parameters.json`, `run_logs/` |
 | Prop. 5.2, Conclusion: A8 ranges from 513 to 2277, only g24 (x) F4 attains 2277 | `hermitian_universal_census.cpp` mode `h24stats` (rank, Hermitian self-orthogonality, d = 8 and A8 of every code) | `classes.bin` | `data/classification/h24_stats_summary.json`, `h24_golay_check.json` |
-| After Prop. 5.2: N recomputed for all 377,737 length-22 codes by a separate program (words of weight 6 and syndromes of error patterns of weight <= 5) | `hermitian_universal_census.cpp` mode `h24` (the same mode that extends the codes; it recomputes N before drawing functionals). The values it was compared with (`census.sqlite`, large data) were computed by another program, which is not in this folder | length-22 codes | `data/classification/recomputed_parent_census.txt.xz` (one line `N id N words6` per code; words6 is the number of words of weight 6 up to scalars); comparison result (`recomputed_N_mismatches: 0`) in `h24_verify.json`, made by `verify_h24_classes.py` |
+| After Prop. 5.2: N computed a second time for all 377,737 length-22 codes, by a program other than the one that computed it first (words of weight 6 and syndromes of error patterns of weight <= 5) | The second computation: `hermitian_universal_census.cpp` mode `h24` (the mode that extends the codes; it recomputes N before drawing functionals). The first computation: another program, which is not in this folder; its values are in `census.sqlite` (large data) | length-22 codes | `data/classification/recomputed_parent_census.txt.xz` (one line `N id N words6` per code; words6 is the number of words of weight 6 up to scalars); comparison result (`recomputed_N_mismatches: 0`) in `h24_verify.json`, made by `verify_h24_classes.py` |
 | After Prop. 5.2: canonical forms computed with Traces | `hermitian_universal_census.cpp` (nauty/Traces; this folder was built and checked with nauty 2.9.3, the version used for the run was not recorded) | | keys in `classes.bin` |
 | After Prop. 5.2: 2000 random codes rechecked (self-duality, d = 8) by a program sharing no code with the search | `scripts/classification/verify_h24_classes.py` (pure Python GF(4) arithmetic) | `classes.bin` | `data/classification/h24_verify.json` |
 | After Prop. 5.2: the counts 377,014, 723 and 26,924,931 agree with [M], [HM] and [T] (comparison with the literature, no program); same distributions as [M, Tables 2 and 3] for A8, the orders of the groups of monomial and semilinear maps, and self-conjugacy | `scripts/mcguire/compare_mcguire_tables.py` (our table); `verify_outputs.py` (comparison with the preprint) | `partner.u32`, first-run outputs | `data/mcguire/compare_list_vs_mcguire_tables.txt` |
@@ -253,7 +256,23 @@ data/mcguire/          our table in the format of McGuire's Tables 2 and 3
 data/extract/          inputs of the quick checks
 ```
 
-`python3 -I verify_outputs.py` checks the SHA-256 of every file (`SHA256SUMS`) and recomputes: the length-22 counts
+`python3 -I verify_outputs.py` prints one PASS, FAIL or SKIP line per check and ends with `all checks passed`.
+Without the large data and without the text of McGuire's preprint it prints 58 PASS lines and these five SKIP lines:
+
+```
+SKIP large data checksums  [none of the 112 files of large_data.sha256 is present in large_data/]
+SKIP pairwise check of partner.u32  [large_data/pairing/partner.u32 not present]
+SKIP checks on the full list classes.bin  [large_data/classes.bin not present]
+SKIP comparison with the text of McGuire's preprint  [external/mcguire_2612.00471v1.txt not present; see scripts/mcguire/fetch_mcguire_preprint.sh]
+SKIP recomputation from the raw first-run outputs  [large_data/first_run_out/ not present]
+```
+
+`SHA256SUMS` lists the files of `data/`, `scripts/`, `src/` and `tools/` and the files at the top of this folder
+that belong to the repository, this README included. After a change to a listed file,
+`python3 -I scripts/make_sha256sums.py` writes the list again. Other files at the top of the folder, for example the
+outputs of the commands of section 4, are not checked.
+
+It checks the SHA-256 of every listed file and recomputes: the length-22 counts
 and mass; from the list of length 22, Hermitian self-duality of every code, the pairwise different canonical keys
 of 578,445 codes, the structure of the remaining code, the mass, and the right-hand side of the mass formula of
 Step 3; the mass of the list from the |Mon| distribution; A8 range and the unique code with A8 = 2277; 46,701 and

@@ -176,6 +176,7 @@ laneB() {
   fi
 }
 
+echo "run_quick_checks: running (about 8 minutes); the PASS and FAIL lines are printed together at the end" >&2
 laneA > "$W/laneA.log" 2>&1 &
 PA=$!
 laneB > "$W/laneB.log" 2>&1 &

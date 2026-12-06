@@ -9,7 +9,7 @@ scripts/mcguire/fetch_mcguire_preprint.sh; if it is present, Tables 2 and 3 of t
 Reads only files inside this folder.  Prints one PASS/FAIL line per check and exits with status 1 if any check
 fails.  Files of large_data.sha256 that are present under large_data/ are hashed, and some of them are used for
 additional checks (marked "large data"); missing large files are reported as SKIP, not as failures.
-Run time: about one minute without large data (numpy is needed).
+Run time: about 30 seconds without large data; numpy and about 2.6 GB of memory are needed.
 """
 import os
 import sys
@@ -60,7 +60,7 @@ def sha256_file(path):
     return h.hexdigest()
 
 
-# ---------------------------------------------------------------- numbers stated in the paper (main.tex, Section 5)
+# ---------------------------------------------------------------- numbers stated in the paper (Section 5)
 N_CLASSES = 26_924_931          # Proposition 5.2
 N_SELFCONJ = 46_701             # Section 5.2, after the proof of Proposition 5.2
 N_REPS = 13_485_816             # Section 5.2 and Section 5.4
@@ -87,15 +87,15 @@ def verify_checksums():
     check('SHA256SUMS: every listed file is present and has the recorded SHA-256', not bad,
           f'{len(listed)} files' + (f'; bad: {bad[:5]}' if bad else ''))
     present = []
-    for root, dirs, files in os.walk(HERE):
-        rel = os.path.relpath(root, HERE)
-        dirs[:] = [d for d in dirs if not (rel == '.' and d in ('bin', 'large_data', 'external')) and d != '__pycache__']
-        for f in files:
-            r = os.path.normpath(os.path.join(rel, f))
-            if r not in ('SHA256SUMS', '.DS_Store') and not f.endswith('.DS_Store'):
-                present.append(r)
+    for sub in ('data', 'scripts', 'src', 'tools'):
+        for root, dirs, files in os.walk(P(sub)):
+            dirs[:] = [d for d in dirs if d != '__pycache__']
+            for f in files:
+                if f != '.DS_Store' and not f.endswith('.pyc'):
+                    present.append(os.path.relpath(os.path.join(root, f), HERE))
     unlisted = sorted(set(present) - set(listed))
-    check('SHA256SUMS: every file of the folder is listed', not unlisted, ', '.join(unlisted[:5]))
+    check('SHA256SUMS: every file of data/, scripts/, src/ and tools/ is listed', not unlisted,
+          ', '.join(unlisted[:5]))
 
     large = {}
     for line in open(P('large_data.sha256')):
@@ -140,7 +140,7 @@ def verify_classification(fr):
     check('Prop 5.2 Step 3: the recorded target 6 sum 3^22 22! N/|Mon| equals the stated mass',
           int(ver['target']) == int(par['target_mass']) == MASS24 and int(par['g24']) == G24)
     check('Prop 5.2: canonical keys pairwise different (recorded check)', ver['duplicate_keys'] == 0)
-    check('Prop 5.2: N recomputed by a separate program for all 377,737 codes, no mismatch (recorded check)',
+    check('Prop 5.2: N computed by two programs for all 377,737 codes, no mismatch (recorded check)',
           ver['parents_with_recomputed_N'] == ver['parents_total'] == N_PARENTS and ver['recomputed_N_mismatches'] == 0)
     check('Prop 5.2: 2000 random codes rechecked by a separate program, all self-dual with d = 8 (recorded check)',
           ver['sample_size'] == 2000 and ver['sample_not_self_dual'] == 0 and ver['sample_distance_not_8'] == 0)

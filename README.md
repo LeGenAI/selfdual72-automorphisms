@@ -34,17 +34,21 @@ Every folder has the same four entry points.
 | `LARGE_DATA.md` | the files that are too large for this repository, with sizes, SHA-256 and the commands that regenerate them |
 
 ```sh
-cd order5 && ./run_quick_checks.sh && python3 -I verify_outputs.py    # about 5 minutes + 20 seconds
-cd klein  && ./run_quick_checks.sh && python3 -I verify_outputs.py    # about 8 minutes + 10 seconds
-cd order3 && sh run_quick_checks.sh && python3 -I verify_outputs.py   # about 3 minutes + 30 seconds
+(cd order5 && ./run_quick_checks.sh && python3 -I verify_outputs.py)    # about 5 minutes + 20 seconds
+(cd klein  && ./run_quick_checks.sh && python3 -I verify_outputs.py)    # about 8 minutes + 1 second
+(cd order3 && sh run_quick_checks.sh && python3 -I verify_outputs.py)   # about 3 minutes + 30 seconds
 ```
 
-The times are for an Apple M5 Pro. The quick checks run at most two processes at a time.
+The times are for an Apple M5 Pro. The quick checks run at most two processes at a time. Those of `klein/` print
+their PASS and FAIL lines together at the end. `verify_outputs.py` needs about 1.3 GB of memory in `order5/` and
+about 2.6 GB in `order3/`.
 
 The quick checks do not repeat the full computations. For Section 3 the last level of the enumeration took about
-190 core-hours and its second run without reductions about 1,200. The search of Section 4 took about 30 core-hours
-and the search of Section 5 about 2,250. The README of each folder gives the commands, the machines and the times
-of the full runs, and says which parts a reader can rerun in minutes or hours.
+190 core-hours and its second run without reductions about 1,200. The search of Section 4 took about 5 core-hours
+(Table 3); with the runs without the freeness conditions and without the symmetries, the first program of Section 4
+ran for about 31 core-hours. The search of Section 5 took about 2,250 core-hours, not counting the run of the second
+program on 3,459,816 of the codes. The README of each folder gives the commands, the machines and the times of the
+full runs, and says which parts a reader can rerun in minutes or hours.
 
 ## Requirements
 
@@ -54,8 +58,11 @@ of the full runs, and says which parts a reader can rerun in minutes or hours.
 - nauty and Traces 2.9.3 (`brew install nauty`): headers, the static library and the program `dreadnaut`. The
   Makefiles take `NAUTY_PREFIX` (default `/opt/homebrew`).
 - Python 3.12 with numpy 1.26 and sympy 1.14. The scripts `verify_outputs.py` of `order5/` and `klein/` use only the
-  standard library; the one of `order3/` needs numpy.
-- `xz`.
+  standard library; the one of `order3/` needs numpy. The scripts are run with `python3 -I`, which ignores
+  `PYTHONPATH` and the packages of the user site directory (`pip install --user`). So numpy and sympy must be
+  installed for the interpreter itself, for example in a conda or virtual environment.
+- `bash`, `xz`, `shasum` and `patch`. For the two optional comparisons with files that are not redistributed: `curl`
+  and, in `order3/`, `pdftotext` (poppler).
 
 ## Large data
 
@@ -86,8 +93,10 @@ SHA-256, and gives the commands that regenerate them where this is possible. Thr
 classification behind Proposition 5.2 (about 25 GB) are not deposited; `order3/LARGE_DATA.md` describes them.
 Everything that `verify_outputs.py` checks without the large files is in the repository.
 
-The list of the 41 self-dual [36,18,8] codes (`36-d8.magma`, from the database of Harada and Munemasa) is not
-redistributed. `klein/codes/fetch_36-d8.sh` fetches it and compares it with the generator matrices used here.
+The list of the 41 self-dual [36,18,8] codes (`36-d8.magma`, from the database of binary self-dual codes of
+M. Harada and A. Munemasa; the codes were classified by C. Aguilar Melchor and P. Gaborit) is not redistributed.
+The generator matrices used by the programs (`klein/codes/F36_all41.json`, `klein/independent/data/codes36.json`)
+were converted from that file. `klein/codes/fetch_36-d8.sh` fetches the file and repeats the conversion.
 
 ## Known limitations
 

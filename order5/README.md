@@ -2,7 +2,7 @@
 
 This directory supports the computations of Section 3 of the paper ("Automorphisms of order 5"), which proves
 Theorem 3.18: no doubly-even self-dual [72,36,16] code has an automorphism of order 5. Statement numbers below are
-those of the arXiv version (main.tex).
+those of the arXiv version.
 
 The proof reduces the question to a finite list. For an automorphism σ of order 5, the residual code at a fixed
 codeword of weight 16 (a binary [56,21,16] code) is a sum of a fixed part, given by an *arrangement* (J,Π), and the
@@ -39,7 +39,7 @@ data/graph_checks/           Table 2 pairs, Python recheck results
 All program names are relative to this directory. "Quick check" refers to `run_quick_checks.sh`, "verify" to
 `verify_outputs.py`.
 
-| Statement (main.tex) | Program | Input | Recorded output | Checked by |
+| Statement of the paper | Program | Input | Recorded output | Checked by |
 |---|---|---|---|---|
 | Proposition 3.1: weight enumerator of the residual code; B2 = B4 = B6 = 0, B8, B10, B12, B14 of its dual; determinant 2^36. Also the number 249849 ≡ 4 (mod 5) of codewords of weight 16 of the [72,36,16] code, used in Lemma 3.6 | `scripts/finite_checks/forced_enum.py` | none | printed (expected values in §3) | quick check |
 | Lemma 3.7: the two doubly-even self-orthogonal [12,5] codes containing the all-one word, 25245 = 14850 + 10395, no [12,6] code | `scripts/finite_checks/de12.py` | none | printed | quick check |

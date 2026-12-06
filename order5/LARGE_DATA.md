@@ -10,7 +10,7 @@ Everything the paper states about the census can be checked without them from `d
 
 | File | Size (bytes) | sha256 | Description |
 |---|---:|---|---|
-| `census_keys.txt.gz` | 87,670,448 | `194d6a07fc9eff5e7f6e673245ceff7fbac9f7d59e4778e28a4d87ed3f90d76a` | The canonical forms of the 607,604 inequivalent residual codes, one per line, sorted (line k is code k of `codes.tsv`). |
+| `census_keys.txt.gz` | 87,670,448 | `194d6a07fc9eff5e7f6e673245ceff7fbac9f7d59e4778e28a4d87ed3f90d76a` | The canonical forms of the 607,604 inequivalent residual codes, one per line, sorted (line k is code k of `codes.tsv.xz`). |
 | `census_dcanon_all_hits.txt.gz` | 105,544,883 | `1e600c0965d6f30e07a341e210f30ea9c9977e255af1d594149a0604f435410b` | Output of `dcanon` (tag, canonical form, \|Aut\|, number of words of weight 16) for all 742,914 hit lines of the first run, in the order hits[0::4], hits[1::4], hits[2::4], hits[3::4]. |
 
 A canonical form is the reduced echelon form of the relabelled residual code: 21 rows of 56 bits, written as
