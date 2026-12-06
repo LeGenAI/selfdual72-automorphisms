@@ -1,0 +1,25 @@
+n=36 K=18 variables 74, equations rank 12 (18 given + first-stage consequences), first stage 28 (natural part 17), below 34; wF 8, A 2, E 8; first-stage constraints leave an affine space: False
+new unknowns per row of T': [9, 5, 7, 3, 5, 3, 2, 0, 0, 0]
+constraints used: 5984 by weight {8: 123, 10: 1008, 12: 4853} | first-stage only (coset 0): 40
+first-stage samples: 0 valid of 300000 random assignments; 4 arbitrary ones added
+4 samples; mean log2 density per coset: min -10.00 median -0.23; total -333.6 bits (2.9 s)
+greedy order (coset, new unknowns, log2 branching): [(2, 6, np.float64(-1.0)), (1, 8, np.float64(-11.35)), (333, 2, np.float64(-1.33)), (204, 4, np.float64(-1.75)), (534, 5, np.float64(-7.17)), (69, 3, np.float64(-16.32)), (10, 3, np.float64(-23.14)), (295, 2, np.float64(-35.51)), (222, 1, np.float64(-72.84)), (202, 0, np.float64(-129.2))]
+  default order, sample 0: nodes 0 tests 512 levels [(9, 0, 512)]
+  default order, sample 1: nodes 3 tests 608 levels [(9, 3, 512), (5, 0, 96)]
+  default order, sample 2: nodes 0 tests 512 levels [(9, 0, 512)]
+  default order, sample 3: nodes 0 tests 512 levels [(9, 0, 512)]
+n=36 K=18 variables 74, equations rank 12 (18 given + first-stage consequences), first stage 28 (natural part 17), below 34; wF 8, A 2, E 8; first-stage constraints leave an affine space: False
+new unknowns per row of T': [6, 8, 2, 4, 5, 3, 3, 2, 1, 0]
+constraints used: 5984 by weight {8: 123, 10: 1008, 12: 4853} | first-stage only (coset 0): 40
+  greedy order, sample 0: nodes 0 tests 64 levels [(6, 0, 64)]
+  greedy order, sample 1: nodes 0 tests 64 levels [(6, 0, 64)]
+  greedy order, sample 2: nodes 0 tests 64 levels [(6, 0, 64)]
+  greedy order, sample 3: nodes 0 tests 64 levels [(6, 0, 64)]
+done (4.8 s)
+n=36 K=18 variables 74, equations rank 12 (18 given + first-stage consequences), first stage 28 (natural part 17), below 34; wF 8, A 2, E 8; first-stage constraints leave an affine space: False
+new unknowns per row of T': [6, 8, 2, 4, 5, 3, 3, 2, 1, 0]
+constraints used: 5984 by weight {8: 123, 10: 1008, 12: 4853} | first-stage only (coset 0): 40
+wrote out4/F37_c2.tab levels [6, 8, 2, 4, 5, 3, 3, 2, 1, 0]
+centraliser order 48; 96 affine maps (48 distinct on the natural part, dimension 17 of 28); checks passed (25 constraint-invariance images); wrote out4/F37_c2.grp (2.8 s)
+points: 60 random points, violated cosets agree in every case (mean 182.6 violated cosets per point)
+level sizes: 0 assignments agree, 0 disagree

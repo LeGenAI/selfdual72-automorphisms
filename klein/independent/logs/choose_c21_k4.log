@@ -1,0 +1,3 @@
+class data/cls/c21_k4.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=5940 (first stage 84) |Z|=16 dimN_S=17
+stage1: assignments=2^28 satisfying=944 representatives=118 orbit-size-sum=944 OK  (0.8s)
+order chosen from 4 sample first stages: 160 7c 3c 1d 9 1 6 2 80 

@@ -1,0 +1,3 @@
+class data/cls/c10_k0.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=6196 (first stage 84) |Z|=8 dimN_S=17
+stage1: assignments=2^28 satisfying=912 representatives=228 orbit-size-sum=912 OK  (1.3s)
+order chosen from 4 sample first stages: 13f 6a 23 8a c 3 14 1 4 

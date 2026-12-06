@@ -1,0 +1,8238 @@
+{
+ "records": [
+  {
+   "index": 0,
+   "class3": 523601,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "001005481739",
+    "010003677dfb"
+   ],
+   "F": 1383,
+   "plane": 29,
+   "Q": 664,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78150,
+   "canon": "699f4e0841018b2d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 1,
+   "class3": 523601,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "001005481739",
+    "01000c733a2d"
+   ],
+   "F": 1383,
+   "plane": 29,
+   "Q": 664,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78150,
+   "canon": "699f4e0841018b2d",
+   "aut": "5",
+   "L_new": true
+  },
+  {
+   "index": 2,
+   "class3": 768005,
+   "L": [
+    "000033335511",
+    "0001016a7b4f",
+    "001005927a96",
+    "010005364d9a"
+   ],
+   "F": 1479,
+   "plane": 0,
+   "Q": 568,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 77090,
+   "canon": "43970cab1b89ad3f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 3,
+   "class3": 1008807,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100316a3be",
+    "01000542ed90"
+   ],
+   "F": 799,
+   "plane": 13,
+   "Q": 1248,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78370,
+   "canon": "6f6bc1447b779d51",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 4,
+   "class3": 1257618,
+   "L": [
+    "000033335511",
+    "0001016a56ee",
+    "001003aaf20b",
+    "01000cd2d131"
+   ],
+   "F": 1143,
+   "plane": 12,
+   "Q": 904,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77570,
+   "canon": "ce7581d081b2c2f9",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 5,
+   "class3": 1948422,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "0010053a6f7e",
+    "01000c6013fd"
+   ],
+   "F": 1373,
+   "plane": 6,
+   "Q": 674,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77970,
+   "canon": "300782b170bacabf",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 6,
+   "class3": 996827,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010012b4fdf",
+    "01000f8b977f"
+   ],
+   "F": 471,
+   "plane": 17,
+   "Q": 1576,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78450,
+   "canon": "9a22711a3ff22369",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 75,
+   "omega": 5
+  },
+  {
+   "index": 7,
+   "class3": 996429,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "001001240cfb",
+    "010003277b93"
+   ],
+   "F": 445,
+   "plane": 21,
+   "Q": 1602,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77910,
+   "canon": "57ca5e8d71e4daa2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 8,
+   "class3": 1599632,
+   "L": [
+    "000033335511",
+    "000103592d7b",
+    "0010033938a6",
+    "01000bede221"
+   ],
+   "F": 733,
+   "plane": 12,
+   "Q": 1314,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 79210,
+   "canon": "89f45df83d021047",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 9,
+   "class3": 1512437,
+   "L": [
+    "000033335511",
+    "000103592d6a",
+    "001005962443",
+    "0100015ab3de"
+   ],
+   "F": 1119,
+   "plane": 9,
+   "Q": 928,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 77970,
+   "canon": "761839e7d6195a98",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 10,
+   "class3": 1014843,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010038db2e8",
+    "01000372dc6a"
+   ],
+   "F": 1199,
+   "plane": 10,
+   "Q": 848,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77830,
+   "canon": "3c170f032015333a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 11,
+   "class3": 1680848,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "0010035c2470",
+    "01000a4b2c0a"
+   ],
+   "F": 1462,
+   "plane": 6,
+   "Q": 585,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77630,
+   "canon": "454794b6a38042c3",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 12,
+   "class3": 503251,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "0010014b403f",
+    "01000a4260ec"
+   ],
+   "F": 702,
+   "plane": 26,
+   "Q": 1345,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78350,
+   "canon": "8108da08ef468237",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 13,
+   "class3": 511254,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "0010031679ae",
+    "01000e2363f4"
+   ],
+   "F": 919,
+   "plane": 12,
+   "Q": 1128,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78110,
+   "canon": "c5ed361862f92a37",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 14,
+   "class3": 1364457,
+   "L": [
+    "000033335511",
+    "000103560956",
+    "001003c9ef7b",
+    "01000871e1b9"
+   ],
+   "F": 1831,
+   "plane": 9,
+   "Q": 216,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77230,
+   "canon": "a32b6e4503431cb8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 15,
+   "class3": 732464,
+   "L": [
+    "000033335511",
+    "00010125be6f",
+    "0010011f6dc5",
+    "0100010c3fe5"
+   ],
+   "F": 1815,
+   "plane": 25,
+   "Q": 232,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 78430,
+   "canon": "adbdc7d29fd2b8b2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 16,
+   "class3": 788865,
+   "L": [
+    "000033335511",
+    "000101cd1a2c",
+    "0010013c4c47",
+    "010000f93594"
+   ],
+   "F": 1498,
+   "plane": 17,
+   "Q": 549,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78130,
+   "canon": "cedf047595b6a7cc",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 17,
+   "class3": 434878,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "001001f3be91",
+    "01000167a696"
+   ],
+   "F": 367,
+   "plane": 23,
+   "Q": 1680,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 78050,
+   "canon": "2c02410ea21bcaf1",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 18,
+   "class3": 1015281,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010039583e7",
+    "0100008e463b"
+   ],
+   "F": 1961,
+   "plane": 22,
+   "Q": 86,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 78610,
+   "canon": "958e9b6e6835b13a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 19,
+   "class3": 1135684,
+   "L": [
+    "000033335511",
+    "0001016a4d34",
+    "001001c49931",
+    "01000fe23812"
+   ],
+   "F": 1404,
+   "plane": 20,
+   "Q": 643,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 4992,
+    "7": 90
+   },
+   "J": 78370,
+   "canon": "4d4f77d87292e5f2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 95,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 20,
+   "class3": 999288,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010015c4698",
+    "01000ac2eb82"
+   ],
+   "F": 367,
+   "plane": 17,
+   "Q": 1680,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78910,
+   "canon": "c94bc872a45f1670",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 21,
+   "class3": 1612896,
+   "L": [
+    "000033335511",
+    "000103592d7b",
+    "00100592f057",
+    "010005153216"
+   ],
+   "F": 1747,
+   "plane": 17,
+   "Q": 300,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 50,
+    "8": 5
+   },
+   "J": 78550,
+   "canon": "d5cdf7acbf7068c0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 22,
+   "class3": 1441698,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "0010039c31b3",
+    "010007c5f046"
+   ],
+   "F": 1431,
+   "plane": 3,
+   "Q": 616,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78030,
+   "canon": "f194eae2bbae370c",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 23,
+   "class3": 492107,
+   "L": [
+    "000033335511",
+    "000103590e9c",
+    "00100546bf68",
+    "010008027b33"
+   ],
+   "F": 1341,
+   "plane": 1,
+   "Q": 706,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78630,
+   "canon": "221a900d6cfd3cbf",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 24,
+   "class3": 580112,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010015f3b0b",
+    "010003d70597"
+   ],
+   "F": 2004,
+   "plane": 22,
+   "Q": 43,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 4987,
+    "7": 95
+   },
+   "J": 78010,
+   "canon": "3a1b8e024d3b30a7",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 25,
+   "class3": 1799315,
+   "L": [
+    "000033335511",
+    "0001016caf58",
+    "001003f6f218",
+    "010002f88747"
+   ],
+   "F": 1513,
+   "plane": 12,
+   "Q": 534,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78550,
+   "canon": "6cd6b9becccacdd5",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 26,
+   "class3": 1645317,
+   "L": [
+    "000033335511",
+    "000101279f3d",
+    "0010033445b4",
+    "0100057456ab"
+   ],
+   "F": 1646,
+   "plane": 2,
+   "Q": 401,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 77110,
+   "canon": "c1814bcec2eefa7f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 27,
+   "class3": 1421323,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005ae64a9",
+    "0100013f14c4"
+   ],
+   "F": 254,
+   "plane": 25,
+   "Q": 1793,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 78510,
+   "canon": "33c351f8a8f5acb6",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 28,
+   "class3": 420126,
+   "L": [
+    "000033335511",
+    "0001016a6d28",
+    "001005db0e5a",
+    "0100015b59e6"
+   ],
+   "F": 1821,
+   "plane": 16,
+   "Q": 226,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77750,
+   "canon": "5c716f9c763d7ae5",
+   "aut": "5",
+   "L_new": true,
+   "G14": 105,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 29,
+   "class3": 1412532,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001003b0eac5",
+    "01000429a17e"
+   ],
+   "F": 1431,
+   "plane": 19,
+   "Q": 616,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77890,
+   "canon": "b81a1c8aac17f870",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 30,
+   "omega": 3
+  },
+  {
+   "index": 30,
+   "class3": 624535,
+   "L": [
+    "000033335511",
+    "000103590ebe",
+    "0010019670f7",
+    "010000b0cfc9"
+   ],
+   "F": 1753,
+   "plane": 9,
+   "Q": 294,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77190,
+   "canon": "5596163220794044",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 31,
+   "class3": 1011340,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100348b47b",
+    "01000d8a60b4"
+   ],
+   "F": 1373,
+   "plane": 23,
+   "Q": 674,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77170,
+   "canon": "449c4cf3d4359a41",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 32,
+   "class3": 383344,
+   "L": [
+    "000033335511",
+    "000103561cac",
+    "0010056deb8d",
+    "01000860585a"
+   ],
+   "F": 239,
+   "plane": 22,
+   "Q": 1808,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77850,
+   "canon": "4ead79879a5d30d3",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 33,
+   "class3": 1431351,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "0010018fc05f",
+    "01000cac608f"
+   ],
+   "F": 505,
+   "plane": 3,
+   "Q": 1542,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77950,
+   "canon": "6124a98bd4bdb636",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 34,
+   "class3": 1146956,
+   "L": [
+    "000033335511",
+    "0001016a4d34",
+    "001003e577c0",
+    "01000f18dcb7"
+   ],
+   "F": 1001,
+   "plane": 20,
+   "Q": 1046,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 77070,
+   "canon": "48aa82f2ce6509a8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 35,
+   "class3": 1964562,
+   "L": [
+    "000033335511",
+    "000103561b8f",
+    "001001847be5",
+    "01000380d1f1"
+   ],
+   "F": 871,
+   "plane": 22,
+   "Q": 1176,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5067,
+    "7": 15
+   },
+   "J": 76590,
+   "canon": "824814571a81bfd6",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 60,
+   "omega": 5
+  },
+  {
+   "index": 36,
+   "class3": 1187764,
+   "L": [
+    "000033335511",
+    "0001016c9f2b",
+    "001001b8bab1",
+    "0100025c17d4"
+   ],
+   "F": 941,
+   "plane": 18,
+   "Q": 1106,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77870,
+   "canon": "64af29bb7356f819",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 37,
+   "class3": 528575,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "001005c64f2b",
+    "01000cc67ddf"
+   ],
+   "F": 886,
+   "plane": 6,
+   "Q": 1161,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 77930,
+   "canon": "00e6797ab5b11b1f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 95,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 38,
+   "class3": 579380,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010014c2827",
+    "010004a28e02"
+   ],
+   "F": 1269,
+   "plane": 11,
+   "Q": 778,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5057,
+    "7": 25
+   },
+   "J": 76910,
+   "canon": "723b0869a63d392e",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 39,
+   "class3": 1855791,
+   "L": [
+    "000033335511",
+    "0001016cbd18",
+    "001003be689e",
+    "010006b572bb"
+   ],
+   "F": 1718,
+   "plane": 2,
+   "Q": 329,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5002,
+    "7": 80
+   },
+   "J": 78790,
+   "canon": "6a142922457274f7",
+   "aut": "5",
+   "L_new": true,
+   "G14": 100,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 40,
+   "class3": 437395,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "00100334e9bc",
+    "010001daef3f"
+   ],
+   "F": 1461,
+   "plane": 2,
+   "Q": 586,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78490,
+   "canon": "caa990a1b94df9af",
+   "aut": "5",
+   "L_new": true,
+   "G14": 115,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 41,
+   "class3": 470203,
+   "L": [
+    "000033335511",
+    "00010356360c",
+    "001005efedec",
+    "010005e1baca"
+   ],
+   "F": 889,
+   "plane": 6,
+   "Q": 1158,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78110,
+   "canon": "2071c124868c0fc4",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 75,
+   "omega": 4
+  },
+  {
+   "index": 42,
+   "class3": 1423014,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005e2f72a",
+    "01000e938e79"
+   ],
+   "F": 1211,
+   "plane": 1,
+   "Q": 836,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78310,
+   "canon": "653b706d03397f24",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 43,
+   "class3": 1195017,
+   "L": [
+    "000033335511",
+    "0001016c9f2b",
+    "00100375a74c",
+    "01000fc5f46d"
+   ],
+   "F": 1906,
+   "plane": 29,
+   "Q": 141,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 78170,
+   "canon": "67f4e180b0a76d4d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 44,
+   "class3": 617829,
+   "L": [
+    "000033335511",
+    "000103590ebe",
+    "00100034aec2",
+    "01000abc8e48"
+   ],
+   "F": 1651,
+   "plane": 2,
+   "Q": 396,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 79310,
+   "canon": "7ccd863f226aa028",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 45,
+   "class3": 1085435,
+   "L": [
+    "000033335511",
+    "00010359054f",
+    "0010017bd08a",
+    "0100053a3949"
+   ],
+   "F": 502,
+   "plane": 3,
+   "Q": 1545,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77570,
+   "canon": "29553107d009257f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 46,
+   "class3": 1318640,
+   "L": [
+    "000033335511",
+    "0001012b253e",
+    "001003349005",
+    "010007a30be9"
+   ],
+   "F": 1707,
+   "plane": 17,
+   "Q": 340,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78650,
+   "canon": "104a20222780f15f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 5
+  },
+  {
+   "index": 47,
+   "class3": 1907842,
+   "L": [
+    "000033335511",
+    "0001016c1709",
+    "00100361487e",
+    "010001d4d3c2"
+   ],
+   "F": 1742,
+   "plane": 22,
+   "Q": 305,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78090,
+   "canon": "c988b986c45d913c",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 48,
+   "class3": 1907842,
+   "L": [
+    "000033335511",
+    "0001016c1709",
+    "00100361487e",
+    "010008b1b73f"
+   ],
+   "F": 1742,
+   "plane": 22,
+   "Q": 305,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78090,
+   "canon": "c988b986c45d913c",
+   "aut": "5",
+   "L_new": true
+  },
+  {
+   "index": 49,
+   "class3": 1012249,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010035c1357",
+    "01000c00792a"
+   ],
+   "F": 1438,
+   "plane": 3,
+   "Q": 609,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78450,
+   "canon": "54ec295be44b7597",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 50,
+   "class3": 1685053,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "001003c61980",
+    "01000a1fbfa9"
+   ],
+   "F": 1843,
+   "plane": 8,
+   "Q": 204,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78410,
+   "canon": "30092ba77e0511c8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 51,
+   "class3": 993860,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010003b4484",
+    "01000a26f6f5"
+   ],
+   "F": 1454,
+   "plane": 8,
+   "Q": 593,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 78430,
+   "canon": "f3621c7437582620",
+   "aut": "5",
+   "L_new": true,
+   "G14": 120,
+   "edges": 45,
+   "omega": 3
+  },
+  {
+   "index": 52,
+   "class3": 234664,
+   "L": [
+    "000033335511",
+    "0001016c176f",
+    "001005ad1a2f",
+    "0100001cff51"
+   ],
+   "F": 1934,
+   "plane": 2,
+   "Q": 113,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 77650,
+   "canon": "c62af701988c0e08",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 53,
+   "class3": 1017076,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "001003b7cdc2",
+    "010005f5c6ff"
+   ],
+   "F": 1486,
+   "plane": 15,
+   "Q": 561,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 78670,
+   "canon": "81371a53f05cf0a0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 54,
+   "class3": 1931879,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "00100186dd61",
+    "010008b9a75c"
+   ],
+   "F": 1941,
+   "plane": 18,
+   "Q": 106,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78190,
+   "canon": "e7b9ce7b205d04f6",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 45,
+   "omega": 3
+  },
+  {
+   "index": 55,
+   "class3": 357882,
+   "L": [
+    "000033335511",
+    "000103561cac",
+    "00100037caf1",
+    "010008e0f8fb"
+   ],
+   "F": 351,
+   "plane": 14,
+   "Q": 1696,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77730,
+   "canon": "744f02da56acbcaf",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 56,
+   "class3": 1356688,
+   "L": [
+    "000033335511",
+    "000103560956",
+    "001001ec539c",
+    "010007214b6b"
+   ],
+   "F": 926,
+   "plane": 3,
+   "Q": 1121,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 78010,
+   "canon": "251fb7de06e8bc11",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 57,
+   "class3": 1678693,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "00100324a439",
+    "010009efc6e5"
+   ],
+   "F": 247,
+   "plane": 20,
+   "Q": 1800,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 77350,
+   "canon": "cebf7da4e2b6a6bc",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 58,
+   "class3": 158700,
+   "L": [
+    "000033335511",
+    "00010356065d",
+    "001003fbac12",
+    "010001a35373"
+   ],
+   "F": 1969,
+   "plane": 26,
+   "Q": 78,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78030,
+   "canon": "542142e8f3a1db2d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 59,
+   "class3": 1676303,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "001001e7431c",
+    "010002406e69"
+   ],
+   "F": 1483,
+   "plane": 18,
+   "Q": 564,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78050,
+   "canon": "073c208bc1387a18",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 60,
+   "class3": 1499910,
+   "L": [
+    "000033335511",
+    "000103592d6a",
+    "0010032ba384",
+    "01000527f04f"
+   ],
+   "F": 1898,
+   "plane": 2,
+   "Q": 149,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77930,
+   "canon": "c75709e6acc96d05",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 61,
+   "class3": 1855512,
+   "L": [
+    "000033335511",
+    "0001016cbd18",
+    "001003ad0dbb",
+    "010004d6b874"
+   ],
+   "F": 1863,
+   "plane": 14,
+   "Q": 184,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5002,
+    "7": 80
+   },
+   "J": 78650,
+   "canon": "184e0d1951b8b949",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 75,
+   "omega": 4
+  },
+  {
+   "index": 62,
+   "class3": 829916,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "0010051d59f2",
+    "0100005d037f"
+   ],
+   "F": 1884,
+   "plane": 8,
+   "Q": 163,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 78350,
+   "canon": "6459836f43a9f172",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 63,
+   "class3": 433918,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "001001da5d3c",
+    "010003977b0b"
+   ],
+   "F": 973,
+   "plane": 18,
+   "Q": 1074,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77950,
+   "canon": "7bb8f45cd19a5697",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 64,
+   "class3": 1794721,
+   "L": [
+    "000033335511",
+    "0001016caf58",
+    "0010036e09ce",
+    "010000f609dc"
+   ],
+   "F": 890,
+   "plane": 22,
+   "Q": 1157,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78950,
+   "canon": "0b75845c4795f395",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 65,
+   "class3": 685138,
+   "L": [
+    "000033335511",
+    "0001016a485e",
+    "00100539d51c",
+    "01000d02bcf9"
+   ],
+   "F": 2020,
+   "plane": 0,
+   "Q": 27,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78210,
+   "canon": "12fc8cc807fa0ffe",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 66,
+   "class3": 1021539,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010050e72d0",
+    "01000472dfed"
+   ],
+   "F": 431,
+   "plane": 8,
+   "Q": 1616,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5002,
+    "7": 80
+   },
+   "J": 79070,
+   "canon": "3b9dd65da5755968",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 30,
+   "omega": 3
+  },
+  {
+   "index": 67,
+   "class3": 1422744,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005db05cd",
+    "0100051d4d45"
+   ],
+   "F": 1374,
+   "plane": 6,
+   "Q": 673,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78710,
+   "canon": "1c9c9dabbe8f3d75",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 68,
+   "class3": 642749,
+   "L": [
+    "000033335511",
+    "000103590ebe",
+    "00100569d550",
+    "010005ec1425"
+   ],
+   "F": 1500,
+   "plane": 28,
+   "Q": 547,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78330,
+   "canon": "25b369b9266c8698",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 69,
+   "class3": 1447151,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "00100527bf72",
+    "01000e412871"
+   ],
+   "F": 1431,
+   "plane": 10,
+   "Q": 616,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77930,
+   "canon": "00632ab2ec4f5cca",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 70,
+   "class3": 581157,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010017a76de",
+    "01000064f94f"
+   ],
+   "F": 1342,
+   "plane": 0,
+   "Q": 705,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78670,
+   "canon": "1bd699af58c42e67",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 71,
+   "class3": 1463965,
+   "L": [
+    "000033335511",
+    "0001016c6b9e",
+    "00100365323a",
+    "010003406bc1"
+   ],
+   "F": 1367,
+   "plane": 2,
+   "Q": 680,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78790,
+   "canon": "9550acb5e75ccf5b",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 72,
+   "class3": 1135972,
+   "L": [
+    "000033335511",
+    "0001016a4d34",
+    "001001cc1c4c",
+    "0100055aa8b9"
+   ],
+   "F": 1528,
+   "plane": 5,
+   "Q": 519,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77870,
+   "canon": "d9f9bfb3996f86f0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 73,
+   "class3": 1144781,
+   "L": [
+    "000033335511",
+    "0001016a4d34",
+    "001003ad9dcf",
+    "01000793e4ed"
+   ],
+   "F": 1387,
+   "plane": 25,
+   "Q": 660,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78090,
+   "canon": "46db70156bb9d567",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 74,
+   "class3": 1105586,
+   "L": [
+    "000033335511",
+    "000101277915",
+    "0010016e876f",
+    "010002dcac63"
+   ],
+   "F": 1451,
+   "plane": 22,
+   "Q": 596,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77170,
+   "canon": "918ab448bf103987",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 75,
+   "class3": 1357193,
+   "L": [
+    "000033335511",
+    "000103560956",
+    "001001fabc61",
+    "010007b93418"
+   ],
+   "F": 974,
+   "plane": 15,
+   "Q": 1073,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77970,
+   "canon": "ced04ed14e610b50",
+   "aut": "5",
+   "L_new": true,
+   "G14": 120,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 76,
+   "class3": 812302,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "0010015a0e92",
+    "010006e4ddc6"
+   ],
+   "F": 827,
+   "plane": 23,
+   "Q": 1220,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77310,
+   "canon": "90ae15bf5a5d6201",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 77,
+   "class3": 266764,
+   "L": [
+    "000033335511",
+    "000103590b7e",
+    "001003845102",
+    "01000957d0ad"
+   ],
+   "F": 1765,
+   "plane": 27,
+   "Q": 282,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5057,
+    "7": 25
+   },
+   "J": 77850,
+   "canon": "ad5974876928b25a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 78,
+   "class3": 1032742,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "001005e75716",
+    "01000562c451"
+   ],
+   "F": 1390,
+   "plane": 10,
+   "Q": 657,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78330,
+   "canon": "de77e6f0c80b4628",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 79,
+   "class3": 1001407,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100184fe0d",
+    "01000a95ffaf"
+   ],
+   "F": 973,
+   "plane": 6,
+   "Q": 1074,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77710,
+   "canon": "e552923ee428b8e0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 80,
+   "class3": 637487,
+   "L": [
+    "000033335511",
+    "000103590ebe",
+    "001003e2b541",
+    "01000707b143"
+   ],
+   "F": 982,
+   "plane": 19,
+   "Q": 1065,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 77850,
+   "canon": "3af65287b0a2c5b0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 81,
+   "class3": 765096,
+   "L": [
+    "000033335511",
+    "0001016a7b4f",
+    "001005495584",
+    "01000688de98"
+   ],
+   "F": 1214,
+   "plane": 18,
+   "Q": 833,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 78330,
+   "canon": "2e282a3b786d5f95",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 82,
+   "class3": 1023168,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010052d4d1d",
+    "0100059a927c"
+   ],
+   "F": 890,
+   "plane": 24,
+   "Q": 1157,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 76990,
+   "canon": "32d218d1acc71db4",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 83,
+   "class3": 1593572,
+   "L": [
+    "000033335511",
+    "000103592d7b",
+    "0010019bc0fd",
+    "010000b6a66d"
+   ],
+   "F": 1653,
+   "plane": 7,
+   "Q": 394,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5072,
+    "7": 10
+   },
+   "J": 76850,
+   "canon": "8769e3e056f40235",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 84,
+   "class3": 1668164,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "0010010cdd51",
+    "010007d15dd6"
+   ],
+   "F": 1962,
+   "plane": 13,
+   "Q": 85,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78190,
+   "canon": "93ed1751cbfed1ae",
+   "aut": "5",
+   "L_new": true,
+   "G14": 35,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 85,
+   "class3": 1774819,
+   "L": [
+    "000033335511",
+    "0001016a5d3d",
+    "001005d7d3af",
+    "010003fed57e"
+   ],
+   "F": 1341,
+   "plane": 18,
+   "Q": 706,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 76850,
+   "canon": "7b7bdabdd4809384",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 86,
+   "class3": 272400,
+   "L": [
+    "000033335511",
+    "000103590b7e",
+    "001005e29838",
+    "0100052ce6d6"
+   ],
+   "F": 1459,
+   "plane": 5,
+   "Q": 588,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78470,
+   "canon": "25611c57391712cc",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 87,
+   "class3": 1953955,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "001005c8b190",
+    "01000078aff4"
+   ],
+   "F": 1933,
+   "plane": 5,
+   "Q": 114,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5067,
+    "7": 15
+   },
+   "J": 77590,
+   "canon": "bb27788c9c466a27",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 88,
+   "class3": 1962224,
+   "L": [
+    "000033335511",
+    "000103561b8f",
+    "00100147f5ea",
+    "010001664f33"
+   ],
+   "F": 1749,
+   "plane": 15,
+   "Q": 298,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77470,
+   "canon": "8327cb7f245242dd",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 89,
+   "class3": 591319,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010037fcd3b",
+    "01000a5ee68c"
+   ],
+   "F": 1149,
+   "plane": 26,
+   "Q": 898,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77510,
+   "canon": "29326cb61aa38903",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 90,
+   "class3": 1409441,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "00100354f3c0",
+    "010002d55b2f"
+   ],
+   "F": 254,
+   "plane": 11,
+   "Q": 1793,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 78330,
+   "canon": "a73bc5e8802029f9",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 91,
+   "class3": 994564,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100059826b",
+    "010008c73cbd"
+   ],
+   "F": 1390,
+   "plane": 23,
+   "Q": 657,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77550,
+   "canon": "d73ad7014b3c0de8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 92,
+   "class3": 339069,
+   "L": [
+    "000033335511",
+    "0001016c1929",
+    "001003c75a34",
+    "0100061b5539"
+   ],
+   "F": 1522,
+   "plane": 19,
+   "Q": 525,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 78130,
+   "canon": "61d3f85ec54bb31e",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 93,
+   "class3": 291399,
+   "L": [
+    "000033335511",
+    "000100359c5c",
+    "001005bf3553",
+    "010006f48e95"
+   ],
+   "F": 1401,
+   "plane": 9,
+   "Q": 646,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78270,
+   "canon": "4d85fbc6e4c4bbde",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 94,
+   "class3": 706264,
+   "L": [
+    "000033335511",
+    "0001016c4a8b",
+    "00100342a0a5",
+    "010002fe0d7c"
+   ],
+   "F": 501,
+   "plane": 17,
+   "Q": 1546,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 4997,
+    "7": 85
+   },
+   "J": 78790,
+   "canon": "acce48b53bd402c4",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 95,
+   "class3": 1950919,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "0010057bd5c4",
+    "01000474f84e"
+   ],
+   "F": 1884,
+   "plane": 0,
+   "Q": 163,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77070,
+   "canon": "dc57a0e77d06ce95",
+   "aut": "5",
+   "L_new": true,
+   "G14": 20,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 96,
+   "class3": 1568271,
+   "L": [
+    "000033335511",
+    "0001016c2e68",
+    "0010039a07cd",
+    "0100011160f9"
+   ],
+   "F": 446,
+   "plane": 11,
+   "Q": 1601,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 78310,
+   "canon": "1e9d99230fbbd6aa",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 97,
+   "class3": 244617,
+   "L": [
+    "000033335511",
+    "0001016c7abc",
+    "00100579801a",
+    "01000d3e9abf"
+   ],
+   "F": 1207,
+   "plane": 27,
+   "Q": 840,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78110,
+   "canon": "9279b8d66f7ae765",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 98,
+   "class3": 1953837,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "001005c5d1c9",
+    "010007b5a041"
+   ],
+   "F": 1262,
+   "plane": 7,
+   "Q": 785,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 78370,
+   "canon": "ccf87f70fbd812a8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 99,
+   "class3": 449082,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "001005601591",
+    "01000397f797"
+   ],
+   "F": 1778,
+   "plane": 29,
+   "Q": 269,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77510,
+   "canon": "0828a622f700923b",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 100,
+   "class3": 363163,
+   "L": [
+    "000033335511",
+    "000103561cac",
+    "00100171e177",
+    "010000bf63e4"
+   ],
+   "F": 1483,
+   "plane": 7,
+   "Q": 564,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77430,
+   "canon": "582cd7abf22fd1df",
+   "aut": "5",
+   "L_new": true,
+   "G14": 35,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 101,
+   "class3": 1023433,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100532c3a7",
+    "010005391575"
+   ],
+   "F": 1906,
+   "plane": 29,
+   "Q": 141,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77390,
+   "canon": "0ba29b187b775d56",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 102,
+   "class3": 596884,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010050dc24a",
+    "0100009a9624"
+   ],
+   "F": 1597,
+   "plane": 29,
+   "Q": 450,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 79150,
+   "canon": "fa21dbff511a22d0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 103,
+   "class3": 377006,
+   "L": [
+    "000033335511",
+    "000103561cac",
+    "001003ce359f",
+    "0100015c2be1"
+   ],
+   "F": 1183,
+   "plane": 20,
+   "Q": 864,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5067,
+    "7": 15
+   },
+   "J": 77450,
+   "canon": "76d5c1219758d423",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 104,
+   "class3": 1795543,
+   "L": [
+    "000033335511",
+    "0001016caf58",
+    "00100386537b",
+    "01000b9ee008"
+   ],
+   "F": 1972,
+   "plane": 28,
+   "Q": 75,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77710,
+   "canon": "adc6930acf6e6212",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 105,
+   "class3": 1025600,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010055d79e8",
+    "01000ec9d915"
+   ],
+   "F": 1927,
+   "plane": 22,
+   "Q": 120,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78370,
+   "canon": "cf71b9402145c11b",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 106,
+   "class3": 996066,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010011c5456",
+    "01000305d8d4"
+   ],
+   "F": 1465,
+   "plane": 7,
+   "Q": 582,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78570,
+   "canon": "c1a6ab47f9770557",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 107,
+   "class3": 500251,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "0010005a7cc5",
+    "01000a5df9f4"
+   ],
+   "F": 1514,
+   "plane": 26,
+   "Q": 533,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 78850,
+   "canon": "dded2ee6abe17743",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 108,
+   "class3": 1075046,
+   "L": [
+    "000033335511",
+    "0001016c5b9a",
+    "0010039072cf",
+    "0100086e6666"
+   ],
+   "F": 1374,
+   "plane": 4,
+   "Q": 673,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78270,
+   "canon": "9fa53549dffd7245",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 109,
+   "class3": 994643,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010005af6fb",
+    "010007c8ce77"
+   ],
+   "F": 1485,
+   "plane": 29,
+   "Q": 562,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78050,
+   "canon": "9762c427a28cea7a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 110,
+   "class3": 1789930,
+   "L": [
+    "000033335511",
+    "0001016caf58",
+    "001001e409ce",
+    "0100040a2423"
+   ],
+   "F": 1718,
+   "plane": 16,
+   "Q": 329,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5002,
+    "7": 80
+   },
+   "J": 78290,
+   "canon": "7f6ec8497aa8c164",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 111,
+   "class3": 1689314,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "001005347064",
+    "010003f9c3ed"
+   ],
+   "F": 1891,
+   "plane": 13,
+   "Q": 156,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 78010,
+   "canon": "d7694881f2665e7c",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 112,
+   "class3": 431015,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "0010018e496b",
+    "010009f1347d"
+   ],
+   "F": 1623,
+   "plane": 27,
+   "Q": 424,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78130,
+   "canon": "7dfd9fd792ab8143",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 113,
+   "class3": 1317736,
+   "L": [
+    "000033335511",
+    "0001012b253e",
+    "001001aabcf0",
+    "010009152aa4"
+   ],
+   "F": 885,
+   "plane": 18,
+   "Q": 1162,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78910,
+   "canon": "b59debb6daf88cc0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 114,
+   "class3": 812632,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "001001625f96",
+    "010007a17b63"
+   ],
+   "F": 1149,
+   "plane": 5,
+   "Q": 898,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77810,
+   "canon": "d5513f1d98b6d2e0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 115,
+   "class3": 1489914,
+   "L": [
+    "000033335511",
+    "000103592d6a",
+    "00100103fb42",
+    "01000a9d705d"
+   ],
+   "F": 926,
+   "plane": 7,
+   "Q": 1121,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 77390,
+   "canon": "455b1a6ac42749e2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 116,
+   "class3": 481373,
+   "L": [
+    "000033335511",
+    "000103590e9c",
+    "00100313c838",
+    "010009d273ff"
+   ],
+   "F": 1494,
+   "plane": 28,
+   "Q": 553,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78250,
+   "canon": "182aba7b52f6fde2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 117,
+   "class3": 36972,
+   "L": [
+    "000033335511",
+    "0001016c0a17",
+    "00100150ba78",
+    "01000128c96b"
+   ],
+   "F": 1451,
+   "plane": 6,
+   "Q": 596,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77950,
+   "canon": "d55e036505f571f3",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 118,
+   "class3": 1834293,
+   "L": [
+    "000033335511",
+    "0001016c143e",
+    "001001bcbaa6",
+    "01000a27aece"
+   ],
+   "F": 1645,
+   "plane": 3,
+   "Q": 402,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77210,
+   "canon": "f93e0231f5804730",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 119,
+   "class3": 834331,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "0010058f2796",
+    "010000fca560"
+   ],
+   "F": 925,
+   "plane": 11,
+   "Q": 1122,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77590,
+   "canon": "e79b1a3b87191589",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 120,
+   "class3": 1417403,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "0010053c3253",
+    "01000a390710"
+   ],
+   "F": 1893,
+   "plane": 1,
+   "Q": 154,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 77970,
+   "canon": "2342d1483f0de99d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 121,
+   "class3": 1435437,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "001001fa7b6f",
+    "01000a6234a2"
+   ],
+   "F": 1454,
+   "plane": 26,
+   "Q": 593,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5067,
+    "7": 15
+   },
+   "J": 76810,
+   "canon": "da8af6fde2693395",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 122,
+   "class3": 758750,
+   "L": [
+    "000033335511",
+    "0001016a7b4f",
+    "001003a56774",
+    "01000e3244da"
+   ],
+   "F": 1451,
+   "plane": 19,
+   "Q": 596,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 79130,
+   "canon": "85cf0f3399f00fce",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 123,
+   "class3": 1418911,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005670c18",
+    "010001e55b6b"
+   ],
+   "F": 1772,
+   "plane": 15,
+   "Q": 275,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78590,
+   "canon": "433baafbfc7494c4",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 124,
+   "class3": 761836,
+   "L": [
+    "000033335511",
+    "0001016a7b4f",
+    "001003f4c54b",
+    "01000fb4a374"
+   ],
+   "F": 1004,
+   "plane": 15,
+   "Q": 1043,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77750,
+   "canon": "e3c87e57d4c82563",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 125,
+   "class3": 1421479,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005b2f98a",
+    "0100073a57c8"
+   ],
+   "F": 506,
+   "plane": 12,
+   "Q": 1541,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5057,
+    "7": 25
+   },
+   "J": 77010,
+   "canon": "89439ec4e7ebbb02",
+   "aut": "5",
+   "L_new": true,
+   "G14": 35,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 126,
+   "class3": 1692490,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "00100586f517",
+    "01000710e179"
+   ],
+   "F": 982,
+   "plane": 1,
+   "Q": 1065,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 76970,
+   "canon": "3a0657a944f36c10",
+   "aut": "5",
+   "L_new": true,
+   "G14": 5,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 127,
+   "class3": 984264,
+   "L": [
+    "000033335511",
+    "0001035903de",
+    "00100308244d",
+    "010000c55339"
+   ],
+   "F": 1498,
+   "plane": 28,
+   "Q": 549,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78830,
+   "canon": "7a648eaa59bf732d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 128,
+   "class3": 1560516,
+   "L": [
+    "000033335511",
+    "0001016c2e68",
+    "00100162e59f",
+    "01000ce908b0"
+   ],
+   "F": 1491,
+   "plane": 6,
+   "Q": 556,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77710,
+   "canon": "d53efc5934a91eb1",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 129,
+   "class3": 1008175,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010030a714e",
+    "01000efae922"
+   ],
+   "F": 499,
+   "plane": 5,
+   "Q": 1548,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 77930,
+   "canon": "cd743c72cd0ea7a6",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 130,
+   "class3": 470944,
+   "L": [
+    "000033335511",
+    "000103590e9c",
+    "0010001fa557",
+    "0100041e1622"
+   ],
+   "F": 1465,
+   "plane": 3,
+   "Q": 582,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77590,
+   "canon": "2f3c09dfe277d8fb",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 131,
+   "class3": 448964,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "0010055d77fb",
+    "010001c9d65d"
+   ],
+   "F": 871,
+   "plane": 4,
+   "Q": 1176,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78850,
+   "canon": "9da41579ccbd616e",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 132,
+   "class3": 19716,
+   "L": [
+    "000033335511",
+    "0001012b1d12",
+    "001003d8eaff",
+    "010003b44202"
+   ],
+   "F": 1881,
+   "plane": 23,
+   "Q": 166,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77650,
+   "canon": "7264d283326e85cd",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 133,
+   "class3": 599234,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010054ca22c",
+    "01000605dea3"
+   ],
+   "F": 974,
+   "plane": 19,
+   "Q": 1073,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78450,
+   "canon": "5f1cfaef8a468a7f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 134,
+   "class3": 996642,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100128485b",
+    "010001034963"
+   ],
+   "F": 1724,
+   "plane": 25,
+   "Q": 323,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77970,
+   "canon": "d6f6ea922e7b66de",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 135,
+   "class3": 490728,
+   "L": [
+    "000033335511",
+    "000103590e9c",
+    "0010051fb814",
+    "01000710133b"
+   ],
+   "F": 1843,
+   "plane": 11,
+   "Q": 204,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 78410,
+   "canon": "684da34eab860a71",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 136,
+   "class3": 1197636,
+   "L": [
+    "000033335511",
+    "0001016c9f2b",
+    "001003ba6baf",
+    "010001441717"
+   ],
+   "F": 1905,
+   "plane": 28,
+   "Q": 142,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78590,
+   "canon": "caaf24f82ad464fe",
+   "aut": "5",
+   "L_new": true,
+   "G14": 35,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 137,
+   "class3": 1439488,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "00100363bb27",
+    "0100018e906e"
+   ],
+   "F": 956,
+   "plane": 5,
+   "Q": 1091,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77830,
+   "canon": "d990069e627469fe",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 138,
+   "class3": 1358323,
+   "L": [
+    "000033335511",
+    "000103560956",
+    "0010031b7edc",
+    "010006e41c2e"
+   ],
+   "F": 1958,
+   "plane": 26,
+   "Q": 89,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78110,
+   "canon": "92b76afd1edafefe",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 139,
+   "class3": 352068,
+   "L": [
+    "000033335511",
+    "0001016c7b3d",
+    "001003fa1853",
+    "010008ccc22c"
+   ],
+   "F": 1837,
+   "plane": 13,
+   "Q": 210,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78170,
+   "canon": "4bf9ec0bb4ba81f9",
+   "aut": "5",
+   "L_new": true,
+   "G14": 15,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 140,
+   "class3": 1414731,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001003eff9a1",
+    "01000798e25f"
+   ],
+   "F": 2018,
+   "plane": 17,
+   "Q": 29,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78610,
+   "canon": "2eebed3253080fbf",
+   "aut": "5",
+   "L_new": true,
+   "G14": 20,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 141,
+   "class3": 824944,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "0010039d74a5",
+    "01000d58d941"
+   ],
+   "F": 954,
+   "plane": 20,
+   "Q": 1093,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77150,
+   "canon": "8915644e04d7e1cd",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 142,
+   "class3": 447293,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "001005329935",
+    "010006b5c54b"
+   ],
+   "F": 1255,
+   "plane": 14,
+   "Q": 792,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 77750,
+   "canon": "af16ef66e091b83a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  }
+ ],
+ "classes": [
+  {
+   "index": 0,
+   "class3": 523601,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "001005481739",
+    "010003677dfb"
+   ],
+   "F": 1383,
+   "plane": 29,
+   "Q": 664,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78150,
+   "canon": "699f4e0841018b2d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 2,
+   "class3": 768005,
+   "L": [
+    "000033335511",
+    "0001016a7b4f",
+    "001005927a96",
+    "010005364d9a"
+   ],
+   "F": 1479,
+   "plane": 0,
+   "Q": 568,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 77090,
+   "canon": "43970cab1b89ad3f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 3,
+   "class3": 1008807,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100316a3be",
+    "01000542ed90"
+   ],
+   "F": 799,
+   "plane": 13,
+   "Q": 1248,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78370,
+   "canon": "6f6bc1447b779d51",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 4,
+   "class3": 1257618,
+   "L": [
+    "000033335511",
+    "0001016a56ee",
+    "001003aaf20b",
+    "01000cd2d131"
+   ],
+   "F": 1143,
+   "plane": 12,
+   "Q": 904,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77570,
+   "canon": "ce7581d081b2c2f9",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 5,
+   "class3": 1948422,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "0010053a6f7e",
+    "01000c6013fd"
+   ],
+   "F": 1373,
+   "plane": 6,
+   "Q": 674,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77970,
+   "canon": "300782b170bacabf",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 6,
+   "class3": 996827,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010012b4fdf",
+    "01000f8b977f"
+   ],
+   "F": 471,
+   "plane": 17,
+   "Q": 1576,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78450,
+   "canon": "9a22711a3ff22369",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 75,
+   "omega": 5
+  },
+  {
+   "index": 7,
+   "class3": 996429,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "001001240cfb",
+    "010003277b93"
+   ],
+   "F": 445,
+   "plane": 21,
+   "Q": 1602,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77910,
+   "canon": "57ca5e8d71e4daa2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 8,
+   "class3": 1599632,
+   "L": [
+    "000033335511",
+    "000103592d7b",
+    "0010033938a6",
+    "01000bede221"
+   ],
+   "F": 733,
+   "plane": 12,
+   "Q": 1314,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 79210,
+   "canon": "89f45df83d021047",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 9,
+   "class3": 1512437,
+   "L": [
+    "000033335511",
+    "000103592d6a",
+    "001005962443",
+    "0100015ab3de"
+   ],
+   "F": 1119,
+   "plane": 9,
+   "Q": 928,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 77970,
+   "canon": "761839e7d6195a98",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 10,
+   "class3": 1014843,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010038db2e8",
+    "01000372dc6a"
+   ],
+   "F": 1199,
+   "plane": 10,
+   "Q": 848,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77830,
+   "canon": "3c170f032015333a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 11,
+   "class3": 1680848,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "0010035c2470",
+    "01000a4b2c0a"
+   ],
+   "F": 1462,
+   "plane": 6,
+   "Q": 585,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77630,
+   "canon": "454794b6a38042c3",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 12,
+   "class3": 503251,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "0010014b403f",
+    "01000a4260ec"
+   ],
+   "F": 702,
+   "plane": 26,
+   "Q": 1345,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78350,
+   "canon": "8108da08ef468237",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 13,
+   "class3": 511254,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "0010031679ae",
+    "01000e2363f4"
+   ],
+   "F": 919,
+   "plane": 12,
+   "Q": 1128,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78110,
+   "canon": "c5ed361862f92a37",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 14,
+   "class3": 1364457,
+   "L": [
+    "000033335511",
+    "000103560956",
+    "001003c9ef7b",
+    "01000871e1b9"
+   ],
+   "F": 1831,
+   "plane": 9,
+   "Q": 216,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77230,
+   "canon": "a32b6e4503431cb8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 15,
+   "class3": 732464,
+   "L": [
+    "000033335511",
+    "00010125be6f",
+    "0010011f6dc5",
+    "0100010c3fe5"
+   ],
+   "F": 1815,
+   "plane": 25,
+   "Q": 232,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 78430,
+   "canon": "adbdc7d29fd2b8b2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 16,
+   "class3": 788865,
+   "L": [
+    "000033335511",
+    "000101cd1a2c",
+    "0010013c4c47",
+    "010000f93594"
+   ],
+   "F": 1498,
+   "plane": 17,
+   "Q": 549,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78130,
+   "canon": "cedf047595b6a7cc",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 17,
+   "class3": 434878,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "001001f3be91",
+    "01000167a696"
+   ],
+   "F": 367,
+   "plane": 23,
+   "Q": 1680,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 78050,
+   "canon": "2c02410ea21bcaf1",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 18,
+   "class3": 1015281,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010039583e7",
+    "0100008e463b"
+   ],
+   "F": 1961,
+   "plane": 22,
+   "Q": 86,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 78610,
+   "canon": "958e9b6e6835b13a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 19,
+   "class3": 1135684,
+   "L": [
+    "000033335511",
+    "0001016a4d34",
+    "001001c49931",
+    "01000fe23812"
+   ],
+   "F": 1404,
+   "plane": 20,
+   "Q": 643,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 4992,
+    "7": 90
+   },
+   "J": 78370,
+   "canon": "4d4f77d87292e5f2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 95,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 20,
+   "class3": 999288,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010015c4698",
+    "01000ac2eb82"
+   ],
+   "F": 367,
+   "plane": 17,
+   "Q": 1680,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78910,
+   "canon": "c94bc872a45f1670",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 21,
+   "class3": 1612896,
+   "L": [
+    "000033335511",
+    "000103592d7b",
+    "00100592f057",
+    "010005153216"
+   ],
+   "F": 1747,
+   "plane": 17,
+   "Q": 300,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 50,
+    "8": 5
+   },
+   "J": 78550,
+   "canon": "d5cdf7acbf7068c0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 22,
+   "class3": 1441698,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "0010039c31b3",
+    "010007c5f046"
+   ],
+   "F": 1431,
+   "plane": 3,
+   "Q": 616,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78030,
+   "canon": "f194eae2bbae370c",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 23,
+   "class3": 492107,
+   "L": [
+    "000033335511",
+    "000103590e9c",
+    "00100546bf68",
+    "010008027b33"
+   ],
+   "F": 1341,
+   "plane": 1,
+   "Q": 706,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78630,
+   "canon": "221a900d6cfd3cbf",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 24,
+   "class3": 580112,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010015f3b0b",
+    "010003d70597"
+   ],
+   "F": 2004,
+   "plane": 22,
+   "Q": 43,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 4987,
+    "7": 95
+   },
+   "J": 78010,
+   "canon": "3a1b8e024d3b30a7",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 25,
+   "class3": 1799315,
+   "L": [
+    "000033335511",
+    "0001016caf58",
+    "001003f6f218",
+    "010002f88747"
+   ],
+   "F": 1513,
+   "plane": 12,
+   "Q": 534,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78550,
+   "canon": "6cd6b9becccacdd5",
+   "aut": "5",
+   "L_new": true,
+   "G14": 85,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 26,
+   "class3": 1645317,
+   "L": [
+    "000033335511",
+    "000101279f3d",
+    "0010033445b4",
+    "0100057456ab"
+   ],
+   "F": 1646,
+   "plane": 2,
+   "Q": 401,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 77110,
+   "canon": "c1814bcec2eefa7f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 27,
+   "class3": 1421323,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005ae64a9",
+    "0100013f14c4"
+   ],
+   "F": 254,
+   "plane": 25,
+   "Q": 1793,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 78510,
+   "canon": "33c351f8a8f5acb6",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 28,
+   "class3": 420126,
+   "L": [
+    "000033335511",
+    "0001016a6d28",
+    "001005db0e5a",
+    "0100015b59e6"
+   ],
+   "F": 1821,
+   "plane": 16,
+   "Q": 226,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77750,
+   "canon": "5c716f9c763d7ae5",
+   "aut": "5",
+   "L_new": true,
+   "G14": 105,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 29,
+   "class3": 1412532,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001003b0eac5",
+    "01000429a17e"
+   ],
+   "F": 1431,
+   "plane": 19,
+   "Q": 616,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77890,
+   "canon": "b81a1c8aac17f870",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 30,
+   "omega": 3
+  },
+  {
+   "index": 30,
+   "class3": 624535,
+   "L": [
+    "000033335511",
+    "000103590ebe",
+    "0010019670f7",
+    "010000b0cfc9"
+   ],
+   "F": 1753,
+   "plane": 9,
+   "Q": 294,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77190,
+   "canon": "5596163220794044",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 31,
+   "class3": 1011340,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100348b47b",
+    "01000d8a60b4"
+   ],
+   "F": 1373,
+   "plane": 23,
+   "Q": 674,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77170,
+   "canon": "449c4cf3d4359a41",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 32,
+   "class3": 383344,
+   "L": [
+    "000033335511",
+    "000103561cac",
+    "0010056deb8d",
+    "01000860585a"
+   ],
+   "F": 239,
+   "plane": 22,
+   "Q": 1808,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77850,
+   "canon": "4ead79879a5d30d3",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 33,
+   "class3": 1431351,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "0010018fc05f",
+    "01000cac608f"
+   ],
+   "F": 505,
+   "plane": 3,
+   "Q": 1542,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77950,
+   "canon": "6124a98bd4bdb636",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 34,
+   "class3": 1146956,
+   "L": [
+    "000033335511",
+    "0001016a4d34",
+    "001003e577c0",
+    "01000f18dcb7"
+   ],
+   "F": 1001,
+   "plane": 20,
+   "Q": 1046,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 77070,
+   "canon": "48aa82f2ce6509a8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 35,
+   "class3": 1964562,
+   "L": [
+    "000033335511",
+    "000103561b8f",
+    "001001847be5",
+    "01000380d1f1"
+   ],
+   "F": 871,
+   "plane": 22,
+   "Q": 1176,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5067,
+    "7": 15
+   },
+   "J": 76590,
+   "canon": "824814571a81bfd6",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 60,
+   "omega": 5
+  },
+  {
+   "index": 36,
+   "class3": 1187764,
+   "L": [
+    "000033335511",
+    "0001016c9f2b",
+    "001001b8bab1",
+    "0100025c17d4"
+   ],
+   "F": 941,
+   "plane": 18,
+   "Q": 1106,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77870,
+   "canon": "64af29bb7356f819",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 37,
+   "class3": 528575,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "001005c64f2b",
+    "01000cc67ddf"
+   ],
+   "F": 886,
+   "plane": 6,
+   "Q": 1161,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 77930,
+   "canon": "00e6797ab5b11b1f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 95,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 38,
+   "class3": 579380,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010014c2827",
+    "010004a28e02"
+   ],
+   "F": 1269,
+   "plane": 11,
+   "Q": 778,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5057,
+    "7": 25
+   },
+   "J": 76910,
+   "canon": "723b0869a63d392e",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 39,
+   "class3": 1855791,
+   "L": [
+    "000033335511",
+    "0001016cbd18",
+    "001003be689e",
+    "010006b572bb"
+   ],
+   "F": 1718,
+   "plane": 2,
+   "Q": 329,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5002,
+    "7": 80
+   },
+   "J": 78790,
+   "canon": "6a142922457274f7",
+   "aut": "5",
+   "L_new": true,
+   "G14": 100,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 40,
+   "class3": 437395,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "00100334e9bc",
+    "010001daef3f"
+   ],
+   "F": 1461,
+   "plane": 2,
+   "Q": 586,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78490,
+   "canon": "caa990a1b94df9af",
+   "aut": "5",
+   "L_new": true,
+   "G14": 115,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 41,
+   "class3": 470203,
+   "L": [
+    "000033335511",
+    "00010356360c",
+    "001005efedec",
+    "010005e1baca"
+   ],
+   "F": 889,
+   "plane": 6,
+   "Q": 1158,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78110,
+   "canon": "2071c124868c0fc4",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 75,
+   "omega": 4
+  },
+  {
+   "index": 42,
+   "class3": 1423014,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005e2f72a",
+    "01000e938e79"
+   ],
+   "F": 1211,
+   "plane": 1,
+   "Q": 836,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78310,
+   "canon": "653b706d03397f24",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 43,
+   "class3": 1195017,
+   "L": [
+    "000033335511",
+    "0001016c9f2b",
+    "00100375a74c",
+    "01000fc5f46d"
+   ],
+   "F": 1906,
+   "plane": 29,
+   "Q": 141,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 78170,
+   "canon": "67f4e180b0a76d4d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 44,
+   "class3": 617829,
+   "L": [
+    "000033335511",
+    "000103590ebe",
+    "00100034aec2",
+    "01000abc8e48"
+   ],
+   "F": 1651,
+   "plane": 2,
+   "Q": 396,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 79310,
+   "canon": "7ccd863f226aa028",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 75,
+   "omega": 3
+  },
+  {
+   "index": 45,
+   "class3": 1085435,
+   "L": [
+    "000033335511",
+    "00010359054f",
+    "0010017bd08a",
+    "0100053a3949"
+   ],
+   "F": 502,
+   "plane": 3,
+   "Q": 1545,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77570,
+   "canon": "29553107d009257f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 46,
+   "class3": 1318640,
+   "L": [
+    "000033335511",
+    "0001012b253e",
+    "001003349005",
+    "010007a30be9"
+   ],
+   "F": 1707,
+   "plane": 17,
+   "Q": 340,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78650,
+   "canon": "104a20222780f15f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 5
+  },
+  {
+   "index": 47,
+   "class3": 1907842,
+   "L": [
+    "000033335511",
+    "0001016c1709",
+    "00100361487e",
+    "010001d4d3c2"
+   ],
+   "F": 1742,
+   "plane": 22,
+   "Q": 305,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78090,
+   "canon": "c988b986c45d913c",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 49,
+   "class3": 1012249,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010035c1357",
+    "01000c00792a"
+   ],
+   "F": 1438,
+   "plane": 3,
+   "Q": 609,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78450,
+   "canon": "54ec295be44b7597",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 50,
+   "class3": 1685053,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "001003c61980",
+    "01000a1fbfa9"
+   ],
+   "F": 1843,
+   "plane": 8,
+   "Q": 204,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78410,
+   "canon": "30092ba77e0511c8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 51,
+   "class3": 993860,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010003b4484",
+    "01000a26f6f5"
+   ],
+   "F": 1454,
+   "plane": 8,
+   "Q": 593,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 78430,
+   "canon": "f3621c7437582620",
+   "aut": "5",
+   "L_new": true,
+   "G14": 120,
+   "edges": 45,
+   "omega": 3
+  },
+  {
+   "index": 52,
+   "class3": 234664,
+   "L": [
+    "000033335511",
+    "0001016c176f",
+    "001005ad1a2f",
+    "0100001cff51"
+   ],
+   "F": 1934,
+   "plane": 2,
+   "Q": 113,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 77650,
+   "canon": "c62af701988c0e08",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 53,
+   "class3": 1017076,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "001003b7cdc2",
+    "010005f5c6ff"
+   ],
+   "F": 1486,
+   "plane": 15,
+   "Q": 561,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 78670,
+   "canon": "81371a53f05cf0a0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 54,
+   "class3": 1931879,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "00100186dd61",
+    "010008b9a75c"
+   ],
+   "F": 1941,
+   "plane": 18,
+   "Q": 106,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78190,
+   "canon": "e7b9ce7b205d04f6",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 45,
+   "omega": 3
+  },
+  {
+   "index": 55,
+   "class3": 357882,
+   "L": [
+    "000033335511",
+    "000103561cac",
+    "00100037caf1",
+    "010008e0f8fb"
+   ],
+   "F": 351,
+   "plane": 14,
+   "Q": 1696,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77730,
+   "canon": "744f02da56acbcaf",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 56,
+   "class3": 1356688,
+   "L": [
+    "000033335511",
+    "000103560956",
+    "001001ec539c",
+    "010007214b6b"
+   ],
+   "F": 926,
+   "plane": 3,
+   "Q": 1121,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 78010,
+   "canon": "251fb7de06e8bc11",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 57,
+   "class3": 1678693,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "00100324a439",
+    "010009efc6e5"
+   ],
+   "F": 247,
+   "plane": 20,
+   "Q": 1800,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 77350,
+   "canon": "cebf7da4e2b6a6bc",
+   "aut": "5",
+   "L_new": true,
+   "G14": 90,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 58,
+   "class3": 158700,
+   "L": [
+    "000033335511",
+    "00010356065d",
+    "001003fbac12",
+    "010001a35373"
+   ],
+   "F": 1969,
+   "plane": 26,
+   "Q": 78,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78030,
+   "canon": "542142e8f3a1db2d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 59,
+   "class3": 1676303,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "001001e7431c",
+    "010002406e69"
+   ],
+   "F": 1483,
+   "plane": 18,
+   "Q": 564,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78050,
+   "canon": "073c208bc1387a18",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 60,
+   "class3": 1499910,
+   "L": [
+    "000033335511",
+    "000103592d6a",
+    "0010032ba384",
+    "01000527f04f"
+   ],
+   "F": 1898,
+   "plane": 2,
+   "Q": 149,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77930,
+   "canon": "c75709e6acc96d05",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 61,
+   "class3": 1855512,
+   "L": [
+    "000033335511",
+    "0001016cbd18",
+    "001003ad0dbb",
+    "010004d6b874"
+   ],
+   "F": 1863,
+   "plane": 14,
+   "Q": 184,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5002,
+    "7": 80
+   },
+   "J": 78650,
+   "canon": "184e0d1951b8b949",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 75,
+   "omega": 4
+  },
+  {
+   "index": 62,
+   "class3": 829916,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "0010051d59f2",
+    "0100005d037f"
+   ],
+   "F": 1884,
+   "plane": 8,
+   "Q": 163,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 78350,
+   "canon": "6459836f43a9f172",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 63,
+   "class3": 433918,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "001001da5d3c",
+    "010003977b0b"
+   ],
+   "F": 973,
+   "plane": 18,
+   "Q": 1074,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77950,
+   "canon": "7bb8f45cd19a5697",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 64,
+   "class3": 1794721,
+   "L": [
+    "000033335511",
+    "0001016caf58",
+    "0010036e09ce",
+    "010000f609dc"
+   ],
+   "F": 890,
+   "plane": 22,
+   "Q": 1157,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78950,
+   "canon": "0b75845c4795f395",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 65,
+   "class3": 685138,
+   "L": [
+    "000033335511",
+    "0001016a485e",
+    "00100539d51c",
+    "01000d02bcf9"
+   ],
+   "F": 2020,
+   "plane": 0,
+   "Q": 27,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78210,
+   "canon": "12fc8cc807fa0ffe",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 66,
+   "class3": 1021539,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010050e72d0",
+    "01000472dfed"
+   ],
+   "F": 431,
+   "plane": 8,
+   "Q": 1616,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5002,
+    "7": 80
+   },
+   "J": 79070,
+   "canon": "3b9dd65da5755968",
+   "aut": "5",
+   "L_new": true,
+   "G14": 110,
+   "edges": 30,
+   "omega": 3
+  },
+  {
+   "index": 67,
+   "class3": 1422744,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005db05cd",
+    "0100051d4d45"
+   ],
+   "F": 1374,
+   "plane": 6,
+   "Q": 673,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78710,
+   "canon": "1c9c9dabbe8f3d75",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 68,
+   "class3": 642749,
+   "L": [
+    "000033335511",
+    "000103590ebe",
+    "00100569d550",
+    "010005ec1425"
+   ],
+   "F": 1500,
+   "plane": 28,
+   "Q": 547,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78330,
+   "canon": "25b369b9266c8698",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 69,
+   "class3": 1447151,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "00100527bf72",
+    "01000e412871"
+   ],
+   "F": 1431,
+   "plane": 10,
+   "Q": 616,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77930,
+   "canon": "00632ab2ec4f5cca",
+   "aut": "5",
+   "L_new": true,
+   "G14": 75,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 70,
+   "class3": 581157,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010017a76de",
+    "01000064f94f"
+   ],
+   "F": 1342,
+   "plane": 0,
+   "Q": 705,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78670,
+   "canon": "1bd699af58c42e67",
+   "aut": "5",
+   "L_new": true,
+   "G14": 80,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 71,
+   "class3": 1463965,
+   "L": [
+    "000033335511",
+    "0001016c6b9e",
+    "00100365323a",
+    "010003406bc1"
+   ],
+   "F": 1367,
+   "plane": 2,
+   "Q": 680,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78790,
+   "canon": "9550acb5e75ccf5b",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 72,
+   "class3": 1135972,
+   "L": [
+    "000033335511",
+    "0001016a4d34",
+    "001001cc1c4c",
+    "0100055aa8b9"
+   ],
+   "F": 1528,
+   "plane": 5,
+   "Q": 519,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77870,
+   "canon": "d9f9bfb3996f86f0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 4
+  },
+  {
+   "index": 73,
+   "class3": 1144781,
+   "L": [
+    "000033335511",
+    "0001016a4d34",
+    "001003ad9dcf",
+    "01000793e4ed"
+   ],
+   "F": 1387,
+   "plane": 25,
+   "Q": 660,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78090,
+   "canon": "46db70156bb9d567",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 74,
+   "class3": 1105586,
+   "L": [
+    "000033335511",
+    "000101277915",
+    "0010016e876f",
+    "010002dcac63"
+   ],
+   "F": 1451,
+   "plane": 22,
+   "Q": 596,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77170,
+   "canon": "918ab448bf103987",
+   "aut": "5",
+   "L_new": true,
+   "G14": 70,
+   "edges": 60,
+   "omega": 3
+  },
+  {
+   "index": 75,
+   "class3": 1357193,
+   "L": [
+    "000033335511",
+    "000103560956",
+    "001001fabc61",
+    "010007b93418"
+   ],
+   "F": 974,
+   "plane": 15,
+   "Q": 1073,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77970,
+   "canon": "ced04ed14e610b50",
+   "aut": "5",
+   "L_new": true,
+   "G14": 120,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 76,
+   "class3": 812302,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "0010015a0e92",
+    "010006e4ddc6"
+   ],
+   "F": 827,
+   "plane": 23,
+   "Q": 1220,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77310,
+   "canon": "90ae15bf5a5d6201",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 77,
+   "class3": 266764,
+   "L": [
+    "000033335511",
+    "000103590b7e",
+    "001003845102",
+    "01000957d0ad"
+   ],
+   "F": 1765,
+   "plane": 27,
+   "Q": 282,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5057,
+    "7": 25
+   },
+   "J": 77850,
+   "canon": "ad5974876928b25a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 78,
+   "class3": 1032742,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "001005e75716",
+    "01000562c451"
+   ],
+   "F": 1390,
+   "plane": 10,
+   "Q": 657,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78330,
+   "canon": "de77e6f0c80b4628",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 79,
+   "class3": 1001407,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100184fe0d",
+    "01000a95ffaf"
+   ],
+   "F": 973,
+   "plane": 6,
+   "Q": 1074,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77710,
+   "canon": "e552923ee428b8e0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 80,
+   "class3": 637487,
+   "L": [
+    "000033335511",
+    "000103590ebe",
+    "001003e2b541",
+    "01000707b143"
+   ],
+   "F": 982,
+   "plane": 19,
+   "Q": 1065,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 77850,
+   "canon": "3af65287b0a2c5b0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 81,
+   "class3": 765096,
+   "L": [
+    "000033335511",
+    "0001016a7b4f",
+    "001005495584",
+    "01000688de98"
+   ],
+   "F": 1214,
+   "plane": 18,
+   "Q": 833,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 78330,
+   "canon": "2e282a3b786d5f95",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 82,
+   "class3": 1023168,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010052d4d1d",
+    "0100059a927c"
+   ],
+   "F": 890,
+   "plane": 24,
+   "Q": 1157,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 76990,
+   "canon": "32d218d1acc71db4",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 83,
+   "class3": 1593572,
+   "L": [
+    "000033335511",
+    "000103592d7b",
+    "0010019bc0fd",
+    "010000b6a66d"
+   ],
+   "F": 1653,
+   "plane": 7,
+   "Q": 394,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5072,
+    "7": 10
+   },
+   "J": 76850,
+   "canon": "8769e3e056f40235",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 84,
+   "class3": 1668164,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "0010010cdd51",
+    "010007d15dd6"
+   ],
+   "F": 1962,
+   "plane": 13,
+   "Q": 85,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78190,
+   "canon": "93ed1751cbfed1ae",
+   "aut": "5",
+   "L_new": true,
+   "G14": 35,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 85,
+   "class3": 1774819,
+   "L": [
+    "000033335511",
+    "0001016a5d3d",
+    "001005d7d3af",
+    "010003fed57e"
+   ],
+   "F": 1341,
+   "plane": 18,
+   "Q": 706,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 76850,
+   "canon": "7b7bdabdd4809384",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 86,
+   "class3": 272400,
+   "L": [
+    "000033335511",
+    "000103590b7e",
+    "001005e29838",
+    "0100052ce6d6"
+   ],
+   "F": 1459,
+   "plane": 5,
+   "Q": 588,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78470,
+   "canon": "25611c57391712cc",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 87,
+   "class3": 1953955,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "001005c8b190",
+    "01000078aff4"
+   ],
+   "F": 1933,
+   "plane": 5,
+   "Q": 114,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5067,
+    "7": 15
+   },
+   "J": 77590,
+   "canon": "bb27788c9c466a27",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 88,
+   "class3": 1962224,
+   "L": [
+    "000033335511",
+    "000103561b8f",
+    "00100147f5ea",
+    "010001664f33"
+   ],
+   "F": 1749,
+   "plane": 15,
+   "Q": 298,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77470,
+   "canon": "8327cb7f245242dd",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 89,
+   "class3": 591319,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010037fcd3b",
+    "01000a5ee68c"
+   ],
+   "F": 1149,
+   "plane": 26,
+   "Q": 898,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77510,
+   "canon": "29326cb61aa38903",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 90,
+   "class3": 1409441,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "00100354f3c0",
+    "010002d55b2f"
+   ],
+   "F": 254,
+   "plane": 11,
+   "Q": 1793,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 78330,
+   "canon": "a73bc5e8802029f9",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 91,
+   "class3": 994564,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100059826b",
+    "010008c73cbd"
+   ],
+   "F": 1390,
+   "plane": 23,
+   "Q": 657,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77550,
+   "canon": "d73ad7014b3c0de8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 92,
+   "class3": 339069,
+   "L": [
+    "000033335511",
+    "0001016c1929",
+    "001003c75a34",
+    "0100061b5539"
+   ],
+   "F": 1522,
+   "plane": 19,
+   "Q": 525,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 78130,
+   "canon": "61d3f85ec54bb31e",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 93,
+   "class3": 291399,
+   "L": [
+    "000033335511",
+    "000100359c5c",
+    "001005bf3553",
+    "010006f48e95"
+   ],
+   "F": 1401,
+   "plane": 9,
+   "Q": 646,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78270,
+   "canon": "4d85fbc6e4c4bbde",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 94,
+   "class3": 706264,
+   "L": [
+    "000033335511",
+    "0001016c4a8b",
+    "00100342a0a5",
+    "010002fe0d7c"
+   ],
+   "F": 501,
+   "plane": 17,
+   "Q": 1546,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 4997,
+    "7": 85
+   },
+   "J": 78790,
+   "canon": "acce48b53bd402c4",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 95,
+   "class3": 1950919,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "0010057bd5c4",
+    "01000474f84e"
+   ],
+   "F": 1884,
+   "plane": 0,
+   "Q": 163,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77070,
+   "canon": "dc57a0e77d06ce95",
+   "aut": "5",
+   "L_new": true,
+   "G14": 20,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 96,
+   "class3": 1568271,
+   "L": [
+    "000033335511",
+    "0001016c2e68",
+    "0010039a07cd",
+    "0100011160f9"
+   ],
+   "F": 446,
+   "plane": 11,
+   "Q": 1601,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 78310,
+   "canon": "1e9d99230fbbd6aa",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 97,
+   "class3": 244617,
+   "L": [
+    "000033335511",
+    "0001016c7abc",
+    "00100579801a",
+    "01000d3e9abf"
+   ],
+   "F": 1207,
+   "plane": 27,
+   "Q": 840,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78110,
+   "canon": "9279b8d66f7ae765",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 98,
+   "class3": 1953837,
+   "L": [
+    "000033335511",
+    "0001016c7a9e",
+    "001005c5d1c9",
+    "010007b5a041"
+   ],
+   "F": 1262,
+   "plane": 7,
+   "Q": 785,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 78370,
+   "canon": "ccf87f70fbd812a8",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 99,
+   "class3": 449082,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "001005601591",
+    "01000397f797"
+   ],
+   "F": 1778,
+   "plane": 29,
+   "Q": 269,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77510,
+   "canon": "0828a622f700923b",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 100,
+   "class3": 363163,
+   "L": [
+    "000033335511",
+    "000103561cac",
+    "00100171e177",
+    "010000bf63e4"
+   ],
+   "F": 1483,
+   "plane": 7,
+   "Q": 564,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77430,
+   "canon": "582cd7abf22fd1df",
+   "aut": "5",
+   "L_new": true,
+   "G14": 35,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 101,
+   "class3": 1023433,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100532c3a7",
+    "010005391575"
+   ],
+   "F": 1906,
+   "plane": 29,
+   "Q": 141,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77390,
+   "canon": "0ba29b187b775d56",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 102,
+   "class3": 596884,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010050dc24a",
+    "0100009a9624"
+   ],
+   "F": 1597,
+   "plane": 29,
+   "Q": 450,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 79150,
+   "canon": "fa21dbff511a22d0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 103,
+   "class3": 377006,
+   "L": [
+    "000033335511",
+    "000103561cac",
+    "001003ce359f",
+    "0100015c2be1"
+   ],
+   "F": 1183,
+   "plane": 20,
+   "Q": 864,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5067,
+    "7": 15
+   },
+   "J": 77450,
+   "canon": "76d5c1219758d423",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 104,
+   "class3": 1795543,
+   "L": [
+    "000033335511",
+    "0001016caf58",
+    "00100386537b",
+    "01000b9ee008"
+   ],
+   "F": 1972,
+   "plane": 28,
+   "Q": 75,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77710,
+   "canon": "adc6930acf6e6212",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 105,
+   "class3": 1025600,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010055d79e8",
+    "01000ec9d915"
+   ],
+   "F": 1927,
+   "plane": 22,
+   "Q": 120,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78370,
+   "canon": "cf71b9402145c11b",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 106,
+   "class3": 996066,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010011c5456",
+    "01000305d8d4"
+   ],
+   "F": 1465,
+   "plane": 7,
+   "Q": 582,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78570,
+   "canon": "c1a6ab47f9770557",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 107,
+   "class3": 500251,
+   "L": [
+    "000033335511",
+    "000103596d4d",
+    "0010005a7cc5",
+    "01000a5df9f4"
+   ],
+   "F": 1514,
+   "plane": 26,
+   "Q": 533,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5007,
+    "7": 75
+   },
+   "J": 78850,
+   "canon": "dded2ee6abe17743",
+   "aut": "5",
+   "L_new": true,
+   "G14": 60,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 108,
+   "class3": 1075046,
+   "L": [
+    "000033335511",
+    "0001016c5b9a",
+    "0010039072cf",
+    "0100086e6666"
+   ],
+   "F": 1374,
+   "plane": 4,
+   "Q": 673,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78270,
+   "canon": "9fa53549dffd7245",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 109,
+   "class3": 994643,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010005af6fb",
+    "010007c8ce77"
+   ],
+   "F": 1485,
+   "plane": 29,
+   "Q": 562,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78050,
+   "canon": "9762c427a28cea7a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 110,
+   "class3": 1789930,
+   "L": [
+    "000033335511",
+    "0001016caf58",
+    "001001e409ce",
+    "0100040a2423"
+   ],
+   "F": 1718,
+   "plane": 16,
+   "Q": 329,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5002,
+    "7": 80
+   },
+   "J": 78290,
+   "canon": "7f6ec8497aa8c164",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 111,
+   "class3": 1689314,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "001005347064",
+    "010003f9c3ed"
+   ],
+   "F": 1891,
+   "plane": 13,
+   "Q": 156,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 78010,
+   "canon": "d7694881f2665e7c",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 112,
+   "class3": 431015,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "0010018e496b",
+    "010009f1347d"
+   ],
+   "F": 1623,
+   "plane": 27,
+   "Q": 424,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 78130,
+   "canon": "7dfd9fd792ab8143",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 113,
+   "class3": 1317736,
+   "L": [
+    "000033335511",
+    "0001012b253e",
+    "001001aabcf0",
+    "010009152aa4"
+   ],
+   "F": 885,
+   "plane": 18,
+   "Q": 1162,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78910,
+   "canon": "b59debb6daf88cc0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 114,
+   "class3": 812632,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "001001625f96",
+    "010007a17b63"
+   ],
+   "F": 1149,
+   "plane": 5,
+   "Q": 898,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77810,
+   "canon": "d5513f1d98b6d2e0",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 115,
+   "class3": 1489914,
+   "L": [
+    "000033335511",
+    "000103592d6a",
+    "00100103fb42",
+    "01000a9d705d"
+   ],
+   "F": 926,
+   "plane": 7,
+   "Q": 1121,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 77390,
+   "canon": "455b1a6ac42749e2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 116,
+   "class3": 481373,
+   "L": [
+    "000033335511",
+    "000103590e9c",
+    "00100313c838",
+    "010009d273ff"
+   ],
+   "F": 1494,
+   "plane": 28,
+   "Q": 553,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78250,
+   "canon": "182aba7b52f6fde2",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 117,
+   "class3": 36972,
+   "L": [
+    "000033335511",
+    "0001016c0a17",
+    "00100150ba78",
+    "01000128c96b"
+   ],
+   "F": 1451,
+   "plane": 6,
+   "Q": 596,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77950,
+   "canon": "d55e036505f571f3",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 118,
+   "class3": 1834293,
+   "L": [
+    "000033335511",
+    "0001016c143e",
+    "001001bcbaa6",
+    "01000a27aece"
+   ],
+   "F": 1645,
+   "plane": 3,
+   "Q": 402,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5042,
+    "7": 40
+   },
+   "J": 77210,
+   "canon": "f93e0231f5804730",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 119,
+   "class3": 834331,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "0010058f2796",
+    "010000fca560"
+   ],
+   "F": 925,
+   "plane": 11,
+   "Q": 1122,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 77590,
+   "canon": "e79b1a3b87191589",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 120,
+   "class3": 1417403,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "0010053c3253",
+    "01000a390710"
+   ],
+   "F": 1893,
+   "plane": 1,
+   "Q": 154,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5017,
+    "7": 65
+   },
+   "J": 77970,
+   "canon": "2342d1483f0de99d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 121,
+   "class3": 1435437,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "001001fa7b6f",
+    "01000a6234a2"
+   ],
+   "F": 1454,
+   "plane": 26,
+   "Q": 593,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5067,
+    "7": 15
+   },
+   "J": 76810,
+   "canon": "da8af6fde2693395",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 122,
+   "class3": 758750,
+   "L": [
+    "000033335511",
+    "0001016a7b4f",
+    "001003a56774",
+    "01000e3244da"
+   ],
+   "F": 1451,
+   "plane": 19,
+   "Q": 596,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 79130,
+   "canon": "85cf0f3399f00fce",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 123,
+   "class3": 1418911,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005670c18",
+    "010001e55b6b"
+   ],
+   "F": 1772,
+   "plane": 15,
+   "Q": 275,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78590,
+   "canon": "433baafbfc7494c4",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 124,
+   "class3": 761836,
+   "L": [
+    "000033335511",
+    "0001016a7b4f",
+    "001003f4c54b",
+    "01000fb4a374"
+   ],
+   "F": 1004,
+   "plane": 15,
+   "Q": 1043,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77750,
+   "canon": "e3c87e57d4c82563",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 125,
+   "class3": 1421479,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001005b2f98a",
+    "0100073a57c8"
+   ],
+   "F": 506,
+   "plane": 12,
+   "Q": 1541,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5057,
+    "7": 25
+   },
+   "J": 77010,
+   "canon": "89439ec4e7ebbb02",
+   "aut": "5",
+   "L_new": true,
+   "G14": 35,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 126,
+   "class3": 1692490,
+   "L": [
+    "000033335511",
+    "0001016a5b35",
+    "00100586f517",
+    "01000710e179"
+   ],
+   "F": 982,
+   "plane": 1,
+   "Q": 1065,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5062,
+    "7": 20
+   },
+   "J": 76970,
+   "canon": "3a0657a944f36c10",
+   "aut": "5",
+   "L_new": true,
+   "G14": 5,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 127,
+   "class3": 984264,
+   "L": [
+    "000033335511",
+    "0001035903de",
+    "00100308244d",
+    "010000c55339"
+   ],
+   "F": 1498,
+   "plane": 28,
+   "Q": 549,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78830,
+   "canon": "7a648eaa59bf732d",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 128,
+   "class3": 1560516,
+   "L": [
+    "000033335511",
+    "0001016c2e68",
+    "00100162e59f",
+    "01000ce908b0"
+   ],
+   "F": 1491,
+   "plane": 6,
+   "Q": 556,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 77710,
+   "canon": "d53efc5934a91eb1",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 129,
+   "class3": 1008175,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "0010030a714e",
+    "01000efae922"
+   ],
+   "F": 499,
+   "plane": 5,
+   "Q": 1548,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5037,
+    "7": 45
+   },
+   "J": 77930,
+   "canon": "cd743c72cd0ea7a6",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 130,
+   "class3": 470944,
+   "L": [
+    "000033335511",
+    "000103590e9c",
+    "0010001fa557",
+    "0100041e1622"
+   ],
+   "F": 1465,
+   "plane": 3,
+   "Q": 582,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77590,
+   "canon": "2f3c09dfe277d8fb",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 131,
+   "class3": 448964,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "0010055d77fb",
+    "010001c9d65d"
+   ],
+   "F": 871,
+   "plane": 4,
+   "Q": 1176,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 78850,
+   "canon": "9da41579ccbd616e",
+   "aut": "5",
+   "L_new": true,
+   "G14": 30,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 132,
+   "class3": 19716,
+   "L": [
+    "000033335511",
+    "0001012b1d12",
+    "001003d8eaff",
+    "010003b44202"
+   ],
+   "F": 1881,
+   "plane": 23,
+   "Q": 166,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77650,
+   "canon": "7264d283326e85cd",
+   "aut": "5",
+   "L_new": true,
+   "G14": 55,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 133,
+   "class3": 599234,
+   "L": [
+    "000033335511",
+    "0001016c8b8d",
+    "0010054ca22c",
+    "01000605dea3"
+   ],
+   "F": 974,
+   "plane": 19,
+   "Q": 1073,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78450,
+   "canon": "5f1cfaef8a468a7f",
+   "aut": "5",
+   "L_new": true,
+   "G14": 50,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 134,
+   "class3": 996642,
+   "L": [
+    "000033335511",
+    "000103591624",
+    "00100128485b",
+    "010001034963"
+   ],
+   "F": 1724,
+   "plane": 25,
+   "Q": 323,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77970,
+   "canon": "d6f6ea922e7b66de",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 135,
+   "class3": 490728,
+   "L": [
+    "000033335511",
+    "000103590e9c",
+    "0010051fb814",
+    "01000710133b"
+   ],
+   "F": 1843,
+   "plane": 11,
+   "Q": 204,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5047,
+    "7": 35
+   },
+   "J": 78410,
+   "canon": "684da34eab860a71",
+   "aut": "5",
+   "L_new": true,
+   "G14": 45,
+   "edges": 15,
+   "omega": 3
+  },
+  {
+   "index": 136,
+   "class3": 1197636,
+   "L": [
+    "000033335511",
+    "0001016c9f2b",
+    "001003ba6baf",
+    "010001441717"
+   ],
+   "F": 1905,
+   "plane": 28,
+   "Q": 142,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78590,
+   "canon": "caaf24f82ad464fe",
+   "aut": "5",
+   "L_new": true,
+   "G14": 35,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 137,
+   "class3": 1439488,
+   "L": [
+    "000033335511",
+    "0001016a595e",
+    "00100363bb27",
+    "0100018e906e"
+   ],
+   "F": 956,
+   "plane": 5,
+   "Q": 1091,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 77830,
+   "canon": "d990069e627469fe",
+   "aut": "5",
+   "L_new": true,
+   "G14": 65,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 138,
+   "class3": 1358323,
+   "L": [
+    "000033335511",
+    "000103560956",
+    "0010031b7edc",
+    "010006e41c2e"
+   ],
+   "F": 1958,
+   "plane": 26,
+   "Q": 89,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5012,
+    "7": 70
+   },
+   "J": 78110,
+   "canon": "92b76afd1edafefe",
+   "aut": "5",
+   "L_new": true,
+   "G14": 25,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 139,
+   "class3": 352068,
+   "L": [
+    "000033335511",
+    "0001016c7b3d",
+    "001003fa1853",
+    "010008ccc22c"
+   ],
+   "F": 1837,
+   "plane": 13,
+   "Q": 210,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5032,
+    "7": 50
+   },
+   "J": 78170,
+   "canon": "4bf9ec0bb4ba81f9",
+   "aut": "5",
+   "L_new": true,
+   "G14": 15,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 140,
+   "class3": 1414731,
+   "L": [
+    "000033335511",
+    "000101279c5f",
+    "001003eff9a1",
+    "01000798e25f"
+   ],
+   "F": 2018,
+   "plane": 17,
+   "Q": 29,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5022,
+    "7": 60
+   },
+   "J": 78610,
+   "canon": "2eebed3253080fbf",
+   "aut": "5",
+   "L_new": true,
+   "G14": 20,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 141,
+   "class3": 824944,
+   "L": [
+    "000033335511",
+    "000103591247",
+    "0010039d74a5",
+    "01000d58d941"
+   ],
+   "F": 954,
+   "plane": 20,
+   "Q": 1093,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5052,
+    "7": 30
+   },
+   "J": 77150,
+   "canon": "8915644e04d7e1cd",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  },
+  {
+   "index": 142,
+   "class3": 447293,
+   "L": [
+    "000033335511",
+    "0001016c7b79",
+    "001005329935",
+    "010006b5c54b"
+   ],
+   "F": 1255,
+   "plane": 14,
+   "Q": 792,
+   "exact": true,
+   "self_orth": true,
+   "doubly_even": true,
+   "has_one": true,
+   "sigma_invariant": true,
+   "k_hist": {
+    "6": 5027,
+    "7": 55
+   },
+   "J": 77750,
+   "canon": "af16ef66e091b83a",
+   "aut": "5",
+   "L_new": true,
+   "G14": 40,
+   "edges": 0,
+   "omega": 1
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+SOL x=3ae M=44,9c,343,282,322,150,1e5,34a,4f4,9c,100
+REP x=3ae orbit=1 sols=1
+SOL x=4f8 M=422,47d,28a,5f6,41a,76b,2aa,1cc,1a8,64,3b
+REP x=4f8 orbit=1 sols=1

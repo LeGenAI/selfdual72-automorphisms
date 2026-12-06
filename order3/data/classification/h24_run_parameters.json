@@ -1,0 +1,9 @@
+{
+ "parents": 377737,
+ "target_mass": "1568638925289250935970591648823135611392000",
+ "g24": "175232954511896091869033107292160000",
+ "workers": 12,
+ "round_samples": 250000000.0,
+ "seed_base": 24000,
+ "record": "key[16] aut(u32 LE) d(u8) G[12x24] packed 2 bits per entry, row major"
+}

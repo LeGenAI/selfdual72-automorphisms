@@ -1,0 +1,55 @@
+instances: 119 (free 84, fixed dimension 10: 31, 11: 4)
+
+symmetric pass (freeness constraints included for the non-free instances)
+  finished: 111; derived equations inconsistent (no first-stage assignment): 7 ['F14_c1', 'F19_c1', 'F21_c9', 'F24_c3', 'F33_c2', 'F4_c1', 'F4_c6']; not finished here: ['F22_c2']
+  solutions: 0
+  orbit sizes add up to the number of valid assignments in every run: True
+  level checks: 804 assignments agree, 0 disagree
+  valid first-stage assignments: 206759552; searched: 11391104; tests: 3.9e+11; engine time: 2.45 core-hours
+  instances without any valid first-stage assignment: 43
+  largest runs:
+    F21_c7: natural part 2^8, valid 33554432, searched 1703936, group 96, 3020 s
+    F16_c0: natural part 2^8, valid 16777216, searched 1048576, group 72, 2746 s
+    F26_c2: natural part 2^8, valid 33554432, searched 2097152, group 72, 1428 s
+    F4_c7: natural part 2^8, valid 33554432, searched 786432, group 576, 463 s
+    F34_c4: natural part 2^2, valid 4096, searched 2048, group 128, 376 s
+    F24_c0: natural part 2^8, valid 33554432, searched 524288, group 576, 215 s
+    F13_c0: natural part 2^28, valid 944128, searched 472064, group 4, 48 s
+    F26_c1: natural part 2^28, valid 591872, searched 147968, group 8, 21 s
+
+symmetric pass without freeness constraints (non-free instances)
+  finished: 27; derived equations inconsistent (no first-stage assignment): 7 ['F14_c1', 'F19_c1', 'F21_c9', 'F24_c3', 'F33_c2', 'F4_c1', 'F4_c6']; not finished here: []
+  solutions: 0
+  orbit sizes add up to the number of valid assignments in every run: True
+  level checks: 60 assignments agree, 0 disagree
+  valid first-stage assignments: 150999040; searched: 6162432; tests: 3.56e+11; engine time: 2.26 core-hours
+  instances without any valid first-stage assignment: 21
+  largest runs:
+    F21_c7: natural part 2^8, valid 33554432, searched 1703936, group 96, 3061 s
+    F16_c0: natural part 2^8, valid 16777216, searched 1048576, group 72, 2672 s
+    F26_c2: natural part 2^8, valid 33554432, searched 2097152, group 72, 1416 s
+    F4_c7: natural part 2^8, valid 33554432, searched 786432, group 576, 453 s
+    F34_c4: natural part 2^2, valid 4096, searched 2048, group 128, 327 s
+    F24_c0: natural part 2^8, valid 33554432, searched 524288, group 576, 214 s
+    F1_c1: natural part 2^14, valid 0, searched 0, group 16, 0 s
+    F2_c0: natural part 2^15, valid 0, searched 0, group 128, 0 s
+
+pass without symmetry (first version of the code, all first-stage assignments)
+  F24_c0: finished chunks 64/64 solutions 0
+  F4_c7: finished chunks 64/64 solutions 0
+  F22_c2: finished chunks 64/64 solutions 0
+  F21_c7: finished chunks 64/64 solutions 0
+  F26_c2: finished chunks 64/64 solutions 0
+  F16_c0: finished chunks 64/64 solutions 0
+  F16_c0: 16777216 first-stage assignments, solutions 0, 4.73 core-hours
+  F21_c7: 33554432 first-stage assignments, solutions 0, 7.53 core-hours
+  F22_c2: 2048 first-stage assignments, solutions 0, 2.78 core-hours
+  F24_c0: 33554432 first-stage assignments, solutions 0, 1.73 core-hours
+  F26_c2: 33554432 first-stage assignments, solutions 0, 2.41 core-hours
+  F4_c7: 33554432 first-stage assignments, solutions 0, 4.74 core-hours
+
+old solver, instances finished there: 43
+  UNSAT at root there: ['F14_c1', 'F19_c1', 'F21_c9', 'F24_c3', 'F33_c2', 'F4_c1', 'F4_c6']
+  stage-boundary nodes there > 0: []
+  of the others, valid first-stage assignments here = 0: 36 of 36
+  instances with no valid first-stage assignment here that the old solver had not finished: ['F12_c4', 'F12_c5', 'F19_c6', 'F21_c3', 'F24_c2', 'F31_c1', 'F4_c3']

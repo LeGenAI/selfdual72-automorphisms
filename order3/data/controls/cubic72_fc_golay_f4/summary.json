@@ -1,0 +1,102 @@
+{
+ "quaternary_class_index": 26923788,
+ "aut": 734469120,
+ "A8": 2277,
+ "A10": 0,
+ "A12": 220248,
+ "weight8_supports": 759,
+ "weight10_supports": 0,
+ "weight12_supports": 37996,
+ "parts": [
+  {
+   "part": 0,
+   "nodes": 759003460,
+   "leaves": 24467,
+   "solutions": 0,
+   "aborted": 0,
+   "seconds": 2703.7
+  },
+  {
+   "part": 1,
+   "nodes": 757237224,
+   "leaves": 24494,
+   "solutions": 0,
+   "aborted": 0,
+   "seconds": 2698.3
+  },
+  {
+   "part": 2,
+   "nodes": 759456186,
+   "leaves": 24627,
+   "solutions": 0,
+   "aborted": 0,
+   "seconds": 2702.1
+  },
+  {
+   "part": 3,
+   "nodes": 757584495,
+   "leaves": 24444,
+   "solutions": 0,
+   "aborted": 0,
+   "seconds": 2701.6
+  },
+  {
+   "part": 4,
+   "nodes": 758292521,
+   "leaves": 24301,
+   "solutions": 0,
+   "aborted": 0,
+   "seconds": 2704.8
+  },
+  {
+   "part": 5,
+   "nodes": 756620708,
+   "leaves": 24412,
+   "solutions": 0,
+   "aborted": 0,
+   "seconds": 2696.2
+  },
+  {
+   "part": 6,
+   "nodes": 761182908,
+   "leaves": 24596,
+   "solutions": 0,
+   "aborted": 0,
+   "seconds": 2713.9
+  },
+  {
+   "part": 7,
+   "nodes": 758406633,
+   "leaves": 24499,
+   "solutions": 0,
+   "aborted": 0,
+   "seconds": 2704.2
+  }
+ ],
+ "total": {
+  "nodes": 6067784135,
+  "leaves": 195840,
+  "solutions": 0
+ },
+ "all_parts_complete": true,
+ "planted_tests": [
+  {
+   "instance": "try_2000_0",
+   "solutions_found": 3,
+   "all_valid": true,
+   "all_in_planted_M24_orbit": true
+  },
+  {
+   "instance": "try_1500_8000",
+   "solutions_found": 3,
+   "all_valid": true,
+   "all_in_planted_M24_orbit": true
+  },
+  {
+   "instance": "try_4000_0",
+   "solutions_found": 3,
+   "all_valid": true,
+   "all_in_planted_M24_orbit": true
+  }
+ ]
+}

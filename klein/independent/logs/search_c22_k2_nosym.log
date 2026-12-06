@@ -1,0 +1,6 @@
+class data/cls_ord/c22_k2.cls: n=36 r=11 p=7 a=11 one_pos=-1 words=6328 (first stage 18) |Z|=240 dimN_S=17
+stage1: assignments=2^11 satisfying=2 representatives=2 orbit-size-sum=2 (no symmetry)  (0.0s)
+stage2: processed=2 of 2  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (1.7s)
+nodes per level: 2 1020 114372 2583552 8841372 8621800 312048 32 0 0 0 0
+tests=248968816
+RESULT data/cls_ord/c22_k2.cls solutions=0 complete=yes time=1.8

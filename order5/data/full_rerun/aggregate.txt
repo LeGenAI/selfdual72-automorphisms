@@ -1,0 +1,5 @@
+shards with a summary: 4000 of 4000
+totals: {'classes': 2003738, 'candidates': 131316973568, 'isotropic': 32701004160, 'admissible': 21566453355, 'non_orderly': 0, 'dual_ok': 16372609705, 'L_some_arr': 79732440, 'arr_pass': 81644040, 'd16': 81644040, 'forced': 33528085}
+census classes met: 607604 of 607604; keys not in the census (summed over shards): 0
+original hit lines: 742914; missing from the re-run: 0
+pairs by |Aut(D)|: {'5': 33528030, '55': 55}

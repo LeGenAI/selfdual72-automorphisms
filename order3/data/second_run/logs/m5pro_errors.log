@@ -1,0 +1,2 @@
+2026-11-19_11:39:23 block 6742 failed rc=1
+2026-11-19_11:40:22 note: block 6742 failed only because the range ran past the end of the list; run_block.sh fixed (range clamped), block rerun by hand

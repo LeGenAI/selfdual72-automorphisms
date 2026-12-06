@@ -1,0 +1,4 @@
+SOL x=101 M=171,192,290,220,377,319,91,346,3b3,1bc
+REP x=101 orbit=1 sols=1
+SOL x=afb8 M=1df,255,3df,35,11f,68,2a7,c5,115,246
+REP x=afb8 orbit=1 sols=1

@@ -1,0 +1,6 @@
+# segment	first_position	count	source
+first_block0	0	2000	reps.u32[0:2000]
+first_block6742	2000	1816	reps.u32[13484000:13485816]
+cmp300	3816	300	reps.u32[100000:100075]+[3000000:3000075]+[8000000:8000075]+[13000000:13000075]
+second_block0	4116	2000	reps_other.u32[0:2000]
+partners	6116	20	partner.u32 of the first 20 codes of first_block0 that are not self-conjugate

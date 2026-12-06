@@ -1,0 +1,4 @@
+2026-11-29_21:21:28 note: Apple M4 Max part of the second run. Same frozen source (sha256 286a7acd...), built here with clang++ -O3 -DNDEBUG -std=c++17 -mcpu=native (binary sha256 5c143ce3...); agreement with the Apple M5 Pro machine on 400 classes of blocks 5100..6500 (cross_machine_check/). Range 0..5029 upward, blocks above SKIP_ABOVE are left to the Apple M5 Pro machine (SKIP_BELOW there).
+2026-11-29_21:21:28 START processes=10 entries=13485816 blocks=6743 block_size=2000 range=0..5029 order=up host=apple-m4-max
+2026-11-29_21:29:16 note: boundary moved, SKIP_ABOVE 3400 -> 2911 (measured 17.0 blocks/h here vs 12.4 on the Apple M5 Pro machine; neither machine near the boundary); Apple M5 Pro SKIP_BELOW = 2912
+2026-11-29_22:31:51 note: STOPPED by user decision (the second run is not needed in full; partial independent check). Finished blocks kept; restart with the same command: nohup caffeinate -i ./master.sh 10 0 5029 >> logs/master.out 2>&1 &

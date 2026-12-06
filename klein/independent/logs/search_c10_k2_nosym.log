@@ -1,0 +1,6 @@
+class data/cls/c10_k2.cls: n=36 r=10 p=8 a=19 one_pos=-1 words=6240 (first stage 40) |Z|=8 dimN_S=17
+stage1: assignments=2^19 satisfying=0 representatives=0 orbit-size-sum=0 (no symmetry)  (0.0s)
+stage2: processed=0 of 0  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.0s)
+nodes per level: 0 0 0 0 0 0 0 0 0 0 0
+tests=0
+RESULT data/cls/c10_k2.cls solutions=0 complete=yes time=0.0

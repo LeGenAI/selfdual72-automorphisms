@@ -1,0 +1,6 @@
+class data/cls_ord/c34_k4.cls: n=36 r=11 p=7 a=11 one_pos=-1 words=6320 (first stage 14) |Z|=64 dimN_S=17
+stage1: assignments=2^11 satisfying=4 representatives=3 orbit-size-sum=4 OK  (0.0s)
+stage2: processed=3 of 3  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.0s)
+nodes per level: 3 816 86016 0 0 0 0 0 0 0 0 0
+tests=250467
+RESULT data/cls_ord/c34_k4.cls solutions=0 complete=yes time=0.0

@@ -1,0 +1,144 @@
+SOL x=d0 M=11,3a,10,a,7,2
+SOL x=d0 M=15,1a,1,a,3,0
+SOL x=d0 M=19,1a,10,b,27,10
+SOL x=d0 M=1d,36,13,29,27,1a
+SOL x=d0 M=21,2e,3a,1e,2c,17
+SOL x=d0 M=25,3a,1,1a,a,3
+SOL x=d0 M=29,36,3a,d,26,17
+SOL x=d0 M=2d,2e,13,2b,4,b
+REP x=d0 orbit=1 sols=8
+SOL x=d6 M=7,25,27,28,20,1e
+SOL x=d6 M=9,30,1c,3d,e,a
+SOL x=d6 M=17,25,f,c,21,12
+SOL x=d6 M=19,8,1c,2f,5,8
+SOL x=d6 M=21,30,c,2c,2,b
+SOL x=d6 M=2f,1d,27,1b,a,5
+SOL x=d6 M=31,8,c,2e,21,19
+SOL x=d6 M=3f,1d,f,2f,23,19
+REP x=d6 orbit=1 sols=8
+SOL x=e8 M=3,7,2,10,18,20
+SOL x=e8 M=7,1f,13,32,3e,38
+SOL x=e8 M=b,13,10,11,1e,20
+SOL x=e8 M=f,7,13,11,3c,30
+SOL x=e8 M=33,1f,2,22,33,39
+SOL x=e8 M=37,33,39,4,37,37
+SOL x=e8 M=3b,33,10,31,1f,2b
+SOL x=e8 M=3f,13,39,35,1f,2d
+REP x=e8 orbit=1 sols=8
+SOL x=ee M=1,1c,3e,6,16,24
+SOL x=ee M=f,9,15,13,3c,30
+SOL x=ee M=11,1c,16,32,3f,38
+SOL x=ee M=1f,31,15,11,1f,22
+SOL x=ee M=27,9,5,2,30,31
+SOL x=ee M=29,24,3e,35,3c,3f
+SOL x=ee M=37,31,5,10,3b,33
+SOL x=ee M=39,24,16,11,3d,33
+REP x=ee orbit=1 sols=8
+SOL x=18e M=3,1f,1e,26,36,18
+SOL x=18e M=7,3f,37,22,36,1e
+SOL x=18e M=11,32,34,20,37,1e
+SOL x=18e M=15,26,37,20,15,e
+SOL x=18e M=29,3e,1e,17,1e,3
+SOL x=18e M=2d,12,25,31,1a,d
+SOL x=18e M=3b,2b,34,3,35,17
+SOL x=18e M=3f,33,25,21,13,f
+REP x=18e orbit=1 sols=8
+SOL x=192 M=3,17,3a,1c,2e,14
+SOL x=192 M=9,16,3a,d,26,14
+SOL x=192 M=17,3b,11,1a,2f,12
+SOL x=192 M=1d,2,1,39,29,18
+SOL x=192 M=25,2,11,18,c,1
+SOL x=192 M=2f,3b,1,2b,22,1b
+SOL x=192 M=31,16,12,38,2f,19
+SOL x=192 M=3b,17,12,39,f,9
+REP x=192 orbit=1 sols=8
+SOL x=1aa M=1,6,2,10,18,20
+SOL x=1aa M=b,7,12,1,14,20
+SOL x=1aa M=15,2a,11,2,35,32
+SOL x=1aa M=1f,13,11,21,37,38
+SOL x=1aa M=27,13,39,14,3e,35
+SOL x=1aa M=2d,2a,39,27,14,2f
+SOL x=1aa M=33,7,2,20,31,39
+SOL x=1aa M=39,6,12,21,15,29
+REP x=1aa orbit=1 sols=8
+SOL x=1b6 M=3,3f,2e,3e,a,2e
+SOL x=1b6 M=7,13,2d,1c,a,24
+SOL x=1b6 M=11,26,2e,3c,29,3e
+SOL x=1b6 M=15,3e,7,1a,b,22
+SOL x=1b6 M=29,2a,3c,3f,c,2f
+SOL x=1b6 M=2d,a,2d,3f,8,2d
+SOL x=1b6 M=3b,b,3c,2f,5,2d
+SOL x=1b6 M=3f,1f,7,2b,23,39
+REP x=1b6 orbit=1 sols=8
+SOL x=2cc M=5,a,11,12,3c,10
+SOL x=2cc M=f,b,1,3,30,10
+SOL x=2cc M=11,1e,12,32,1f,8
+SOL x=2cc M=1b,27,12,11,1d,2
+SOL x=2cc M=23,27,3a,34,3c,1f
+SOL x=2cc M=29,1e,3a,7,16,5
+SOL x=2cc M=37,b,11,32,3d,19
+SOL x=2cc M=3d,a,1,33,19,9
+REP x=2cc orbit=1 sols=8
+SOL x=2d0 M=9,1e,2e,f,22,14
+SOL x=2d0 M=d,32,2d,2d,22,1e
+SOL x=2d0 M=1b,33,4,9,23,12
+SOL x=2d0 M=1f,2b,2d,2f,1,e
+SOL x=2d0 M=23,7,2e,2c,20,1d
+SOL x=2d0 M=27,27,3f,2c,24,1f
+SOL x=2d0 M=31,12,4,38,b,9
+SOL x=2d0 M=35,6,3f,3c,2d,1d
+REP x=2d0 orbit=1 sols=8
+SOL x=2e8 M=9,32,34,31,1e,2e
+SOL x=2e8 M=d,12,1d,35,1e,28
+SOL x=2e8 M=1b,2b,34,33,3d,3e
+SOL x=2e8 M=1f,3f,37,33,1f,2e
+SOL x=2e8 M=23,1f,26,22,32,3d
+SOL x=2e8 M=27,33,1d,4,36,33
+SOL x=2e8 M=31,3e,26,32,3b,3f
+SOL x=2e8 M=35,26,37,10,1d,27
+REP x=2e8 orbit=1 sols=8
+SOL x=2f4 M=7,1b,39,1e,e,24
+SOL x=2f4 M=d,1a,39,f,6,24
+SOL x=2f4 M=13,f,2,2a,1,28
+SOL x=2f4 M=19,36,12,9,7,22
+SOL x=2f4 M=21,36,2,38,a,2b
+SOL x=2f4 M=2b,f,12,b,24,31
+SOL x=2f4 M=35,1a,11,2a,27,39
+SOL x=2f4 M=3f,1b,11,2b,7,29
+REP x=2f4 orbit=1 sols=8
+SOL x=388 M=1,4,16,0,14,0
+SOL x=388 M=f,11,3d,15,3e,14
+SOL x=388 M=11,3c,16,2,37,12
+SOL x=388 M=1f,11,15,21,17,8
+SOL x=388 M=27,29,3d,26,14,f
+SOL x=388 M=29,4,6,11,18,1
+SOL x=388 M=37,29,15,2,15,3
+SOL x=388 M=39,3c,6,3,13,3
+REP x=388 orbit=1 sols=8
+SOL x=38e M=1,a,10,2,14,0
+SOL x=38e M=5,1e,13,2,36,10
+SOL x=38e M=9,12,10,21,16,8
+SOL x=38e M=d,a,1,3,30,10
+SOL x=38e M=31,1e,3a,26,37,1d
+SOL x=38e M=35,3e,13,22,37,1b
+SOL x=38e M=39,3e,3a,17,1f,7
+SOL x=38e M=3d,12,1,31,1b,9
+REP x=38e orbit=1 sols=8
+SOL x=3b0 M=7,3d,1f,2e,26,3a
+SOL x=3b0 M=9,28,24,3b,8,2e
+SOL x=3b0 M=17,5,1f,3c,2d,38
+SOL x=3b0 M=19,28,c,1f,9,22
+SOL x=3b0 M=21,10,24,8,22,35
+SOL x=3b0 M=2f,3d,f,3f,2a,3b
+SOL x=3b0 M=31,10,c,3c,b,29
+SOL x=3b0 M=3f,5,f,3d,9,29
+REP x=3b0 orbit=1 sols=8
+SOL x=3b6 M=13,3b,10,3a,f,2a
+SOL x=3b6 M=17,17,13,18,f,20
+SOL x=3b6 M=1b,17,2,19,2b,30
+SOL x=3b6 M=1f,37,13,19,2f,32
+SOL x=3b6 M=23,23,10,38,2c,3b
+SOL x=3b6 M=27,3b,39,1e,e,27
+SOL x=3b6 M=2b,37,2,9,22,33
+SOL x=3b6 M=2f,23,39,d,4,27
+REP x=3b6 orbit=1 sols=8

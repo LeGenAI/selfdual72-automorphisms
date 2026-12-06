@@ -1,0 +1,21 @@
+c01_k2 seed 2: planted form: kept 5724 of 5940 condition words
+  fast  (cls_ord file): 2 solutions, nodes per level 28862 1598380 15750092 21909580 2117450 318 2 2 2 2
+  naive (ordered file): 2 solutions, nodes per level identical: True, same set: True
+  fast  (default file, other basis and flag): 2 solutions, same forms: True
+  planted form found: True
+  direct check of 2 solutions: every kept word has minimum >= 16: True
+PLANTED c01_k2 seed 2: PASS
+c36_k0 seed 3: planted form: kept 5966 of 6196 condition words
+  fast  (cls_ord file): 2 solutions, nodes per level 12884 1109240 20785998 35591940 1035406 658 2 2 2 2
+  naive (ordered file): 2 solutions, nodes per level identical: True, same set: True
+  fast  (default file, other basis and flag): 2 solutions, same forms: True
+  planted form found: True
+  direct check of 2 solutions: every kept word has minimum >= 16: True
+PLANTED c36_k0 seed 3: PASS
+c23_k0 seed 4: planted form: kept 5639 of 5940 condition words
+  fast  (cls_ord file): 2 solutions, nodes per level 80402 7914238 155157034 400001732 34480996 86666 2 2 2 2
+  naive (ordered file): 2 solutions, nodes per level identical: True, same set: True
+  fast  (default file, other basis and flag): 2 solutions, same forms: True
+  planted form found: True
+  direct check of 2 solutions: every kept word has minimum >= 16: True
+PLANTED c23_k0 seed 4: PASS

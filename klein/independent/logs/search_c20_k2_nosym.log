@@ -1,0 +1,6 @@
+class data/cls_ord/c20_k2.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=5940 (first stage 84) |Z|=8 dimN_S=17
+stage1: assignments=2^28 satisfying=1000 representatives=1000 orbit-size-sum=1000 (no symmetry)  (1.8s)
+stage2: processed=1000 of 1000  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.2s)
+nodes per level: 1000 74232 1020248 374128 17844 16 0 0 0 0
+tests=4756500
+RESULT data/cls_ord/c20_k2.cls solutions=0 complete=yes time=2.0

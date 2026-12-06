@@ -1,0 +1,4 @@
+SOL x=2fa M=35e,11d,48b,607,7a3,150,6a1,154,1b3,659,65c
+REP x=2fa orbit=1 sols=1
+SOL x=58b M=192,35,642,7a0,4c3,30a,414,219,629,7ac,35c
+REP x=58b orbit=1 sols=1

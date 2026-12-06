@@ -1,0 +1,35 @@
+c21_k8 seed 5: planted form: kept 5750 of 5976 condition words  (x0 among the 4 smallest first-stage values)
+  fast  (cls_ord file): 2 solutions, nodes per level 256 131072 17092608 574030216 1922914150 568108876 6685378 24 2 2 2
+  fast  on the 4 first-stage values: 1 solutions, equal to the full run restricted: True
+  naive (same first-stage values): 1 solutions, nodes per level identical: True, same set: True
+  fast  (default file, other basis and flag): 2 solutions, same forms: True
+  planted form found: True
+  direct check of 2 solutions: every kept word has minimum >= 16: True
+PLANTED c21_k8 seed 5: PASS
+c04_k4 seed 6: planted form: kept 5764 of 5976 condition words  (x0 among the 4 smallest first-stage values)
+  fast  (cls_ord file): 2 solutions, nodes per level 256 76832 8660176 359270794 3734456754 3955712246 40902884 886 2 2 2
+  fast  on the 4 first-stage values: 1 solutions, equal to the full run restricted: True
+  naive (same first-stage values): 1 solutions, nodes per level identical: True, same set: True
+  fast  (default file, other basis and flag): 2 solutions, same forms: True
+  planted form found: True
+  direct check of 2 solutions: every kept word has minimum >= 16: True
+PLANTED c04_k4 seed 6: PASS
+c34_k4 seed 7: planted form: kept 6103 of 6320 condition words  (x0 among the 4 smallest first-stage values)
+  fast  (cls_ord file): 2 solutions, nodes per level 4 1808 170208 888224 272 32 20 2 2 2 2 2
+  fast  on the 4 first-stage values: 2 solutions, equal to the full run restricted: True
+  naive (same first-stage values): 2 solutions, nodes per level identical: True, same set: True
+  fast  (default file): timeout
+  planted form found: True
+  direct check of 2 solutions: every kept word has minimum >= 16: True
+PLANTED c34_k4 seed 7: PASS
+c22_k2 seed 8: planted form: kept 6136 of 6328 condition words  (x0 among the 2 smallest first-stage values)
+  fast  (cls_ord file): 2 solutions, nodes per level 2 1020 114372 3542382 14628220 89046004 15844820 9038 2 2 2 2
+  fast  on the 2 first-stage values: 2 solutions, equal to the full run restricted: True
+  naive (same first-stage values): 2 solutions, nodes per level identical: True, same set: True
+  fast  (default file): timeout
+  planted form found: True
+  direct check of 2 solutions: every kept word has minimum >= 16: True
+PLANTED c22_k2 seed 8: PASS
+c24_k4 seed 10: fast search timed out after 900 s
+PLANTED c24_k4 seed 10: INCOMPLETE
+DONE

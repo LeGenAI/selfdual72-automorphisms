@@ -1,0 +1,6 @@
+class data/cls_ord/c08_k1.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=6196 (first stage 84) |Z|=8 dimN_S=17
+stage1: assignments=2^28 satisfying=1168 representatives=1168 orbit-size-sum=1168 (no symmetry)  (1.6s)
+stage2: processed=1168 of 1168  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.6s)
+nodes per level: 1168 99260 2018546 10822876 1009996 38 0 0 0 0
+tests=58941772
+RESULT data/cls_ord/c08_k1.cls solutions=0 complete=yes time=2.2

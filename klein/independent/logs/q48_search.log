@@ -1,0 +1,28 @@
+=== q48_V4_0 nosym
+class data/q48/q48_V4_0.cls: n=24 r=6 p=6 a=10 one_pos=-1 words=707 (first stage 15) |Z|=256 dimN_S=11
+stage1: assignments=2^10 satisfying=32 representatives=32 orbit-size-sum=32 (no symmetry)  (0.0s)
+stage2: processed=32 of 32  solutions(at reps)=128  reps-with-solutions=16  solutions-times-orbit=128  (0.0s)
+nodes per level: 32 640 10240 18816 4728 288 128
+tests=159718
+RESULT data/q48/q48_V4_0.cls solutions=128 complete=yes time=0.0
+=== q48_V4_0 sym
+class data/q48/q48_V4_0.cls: n=24 r=6 p=6 a=10 one_pos=-1 words=707 (first stage 15) |Z|=256 dimN_S=11
+stage1: assignments=2^10 satisfying=32 representatives=2 orbit-size-sum=32 OK  (0.0s)
+stage2: processed=2 of 2  solutions(at reps)=8  reps-with-solutions=1  solutions-times-orbit=128  (0.0s)
+nodes per level: 2 40 640 896 260 20 8
+tests=8226
+RESULT data/q48/q48_V4_0.cls solutions=8 complete=yes time=0.0
+=== q48_V4_1 nosym
+class data/q48/q48_V4_1.cls: n=24 r=7 p=5 a=4 one_pos=5 words=723 (first stage 6) |Z|=384 dimN_S=11
+stage1: assignments=2^4 satisfying=2 representatives=2 orbit-size-sum=2 (no symmetry)  (0.0s)
+stage2: processed=2 of 2  solutions(at reps)=192  reps-with-solutions=2  solutions-times-orbit=192  (0.0s)
+nodes per level: 2 104 2376 19674 44280 18096 576 192
+tests=1489878
+RESULT data/q48/q48_V4_1.cls solutions=192 complete=yes time=0.0
+=== q48_V4_1 sym
+class data/q48/q48_V4_1.cls: n=24 r=7 p=5 a=4 one_pos=5 words=723 (first stage 6) |Z|=384 dimN_S=11
+stage1: assignments=2^4 satisfying=2 representatives=1 orbit-size-sum=2 OK  (0.0s)
+stage2: processed=1 of 1  solutions(at reps)=96  reps-with-solutions=1  solutions-times-orbit=192  (0.0s)
+nodes per level: 1 52 1188 9837 22140 9048 288 96
+tests=744939
+RESULT data/q48/q48_V4_1.cls solutions=96 complete=yes time=0.0

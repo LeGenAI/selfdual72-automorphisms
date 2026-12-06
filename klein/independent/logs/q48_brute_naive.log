@@ -1,0 +1,10 @@
+BRUTE data/q48/q48_V4_0.cls solutions=128 time=0.1
+nodes per level: 32 640 10240 18816 4728 288 128
+RESULT data/q48/q48_V4_0.cls solutions=128 complete=yes time=0.0
+nodes per level: 32 640 10240 18816 4728 288 128
+RESULT data/q48/q48_V4_0.cls solutions=128 complete=yes time=0.0
+BRUTE data/q48/q48_V4_1.cls solutions=192 time=0.4
+nodes per level: 2 104 2376 19674 44280 18096 576 192
+RESULT data/q48/q48_V4_1.cls solutions=192 complete=yes time=0.0
+nodes per level: 2 104 2376 19674 44280 18096 576 192
+RESULT data/q48/q48_V4_1.cls solutions=192 complete=yes time=0.0

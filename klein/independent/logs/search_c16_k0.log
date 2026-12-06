@@ -1,0 +1,6 @@
+class data/cls_ord/c16_k0.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=5940 (first stage 84) |Z|=4 dimN_S=17
+stage1: assignments=2^28 satisfying=548 representatives=274 orbit-size-sum=548 OK  (1.0s)
+stage2: processed=274 of 274  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.1s)
+nodes per level: 274 24991 408218 705773 137188 27 0 0 0 0
+tests=5533061
+RESULT data/cls_ord/c16_k0.cls solutions=0 complete=yes time=1.1

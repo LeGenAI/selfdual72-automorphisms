@@ -1,0 +1,124 @@
+--- c5_chain_engine.cpp.campaign_snapshot
++++ c5_chain_engine.cpp
+@@ -41,6 +41,7 @@
+ #include <algorithm>
+ #include <array>
+ #include <chrono>
++#include <cmath>
+ #include <cstdint>
+ #include <cstdio>
+ #include <cstdlib>
+@@ -262,7 +263,7 @@
+ }
+ static long long g_canon_calls = 0, g_canon_words = 0;
+ 
+-static Key canon_once(const std::vector<Word>& rows, int n) {
++static Key canon_once(const std::vector<Word>& rows, int n, double* grpsize = nullptr) {
+     int j = (int)rows.size();
+     std::vector<Word> cw = codewords(rows);
+     // nu-layers of the nonzero words
+@@ -297,6 +298,8 @@
+     statsblk stats;
+     densenauty(g.data(), lab.data(), ptn.data(), orbits.data(), &options, &stats, m, nv, cg.data());
+     g_canon_calls++; g_canon_words += (long long)W.size();
++    // the graph automorphisms are the block permutations and rotations fixing the code (G0-stabilizer)
++    if (grpsize) *grpsize = std::round((double)(stats.grpsize1 * std::pow(10.0L, (long double)stats.grpsize2)));
+     // relabel: coordinate lab[i] gets canonical position i
+     int inv[64];
+     for (int i = 0; i < nc; i++) inv[lab[i]] = i;
+@@ -1220,9 +1223,86 @@
+     if (argc > 2) { int len = (int)strlen(argv[2]); n = len; }
+     Key h = canon_code(rows, n);
+     printf("%016llx%016llx\n", (unsigned long long)h.a, (unsigned long long)h.b);
++    return 0;
++}
++
++// mass IN OUT.txt [i/N]: per class "index n j |Stab_G0| frobenius_factor nonzero_columns hash_ok" for the mass formula
++// sum over classes of |G0 x| <Frob>| / (|Stab_G0| * factor) = number of labelled codes; the factor counts the
++// Frobenius powers f with Frob^f(X) G0-equivalent to X, and hash_ok checks the stored hash against the minimum over
++// all four Frobenius images
++static int cmd_mass(int argc, char** argv) {
++    if (argc < 4) { fprintf(stderr, "usage: mass IN OUT.txt [i/N]\n"); return 1; }
++    int shard = 0, nshard = 1;
++    if (argc > 4 && sscanf(argv[4], "%d/%d", &shard, &nshard) != 2) { fprintf(stderr, "bad shard\n"); return 1; }
++    std::vector<Rec> classes = read_classes(argv[2]);
++    FILE* fo = fopen(argv[3], "w");
++    if (!fo) { fprintf(stderr, "cannot write %s\n", argv[3]); return 1; }
++    auto t0 = std::chrono::steady_clock::now();
++    long long done = 0, bad = 0;
++    for (size_t ci = 0; ci < classes.size(); ci++) {
++        if ((int)(ci % nshard) != shard) continue;
++        std::vector<Word> r = rec_rows(classes[ci]);
++        int n = classes[ci].n, j = classes[ci].j;
++        double g0 = 0;
++        Key k[4];
++        for (int f = 0; f < 4; f++) {
++            k[f] = canon_once(r, n, f == 0 ? &g0 : nullptr);
++            for (auto& w : r) w = frob(w, n);
++        }
++        // the stored hash is the minimum over the Frobenius images that canon_code selects by orientation
++        int ori = frob_orientation(rec_rows(classes[ci]));
++        int factor = 0;
++        Key best{~0ULL, ~0ULL};
++        for (int f = 0; f < 4; f++) {
++            if (k[f] == k[0]) factor++;
++            bool need = (ori == 0) || (ori == 1 && (f % 2 == 0)) || (ori == 2 && (f % 2 == 1));
++            if (need && k[f] < best) best = k[f];
++        }
++        int nz = 0;
++        for (Word w : rec_rows(classes[ci])) nz |= mask_nz(w);
++        bool ok = best == classes[ci].h;
++        bad += !ok;
++        fprintf(fo, "%zu %d %d %.0f %d %d %d\n", ci, n, j, g0, factor, __builtin_popcount(nz), ok ? 1 : 0);
++        if (++done % 20000 == 0) {
++            double el = std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count();
++            fprintf(stderr, "[mass %d/%d] %lld classes (%.0fs)\n", shard, nshard, done, el);
++        }
++    }
++    fclose(fo);
++    double el = std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count();
++    printf("mass %d/%d: %lld classes, hash mismatches %lld (%.0fs) -> %s\n", shard, nshard, done, bad, el, argv[3]);
+     return 0;
+ }
+ 
++// dgens HITS.jsonl OUT.txt: the 21 generators of D (56-bit hex, one line per hit) for every hit line of `final`
++static bool parse_hit(const std::string& line, std::vector<Word>& L, int& F, int& plane, int& Q, size_t& cls);
++static int cmd_dgens(int argc, char** argv) {
++    if (argc < 4) { fprintf(stderr, "usage: dgens HITS.jsonl OUT.txt\n"); return 1; }
++    init_arrangements();
++    std::vector<int> index_of(1 << 11, -1);
++    FILE* fi = fopen(argv[2], "r");
++    FILE* fo = fopen(argv[3], "w");
++    if (!fi || !fo) { fprintf(stderr, "cannot open files\n"); return 1; }
++    char buf[4096];
++    long long cnt = 0;
++    while (fgets(buf, sizeof buf, fi)) {
++        std::vector<Word> L; int F, plane, Q; size_t cls;
++        if (!parse_hit(buf, L, F, plane, Q, cls)) continue;
++        const Arr* A = nullptr;
++        for (const Arr& a : ARRS) if (a.F == F && a.plane == plane) { A = &a; break; }
++        if (!A || A->Q != Q) { fprintf(stderr, "arrangement not found\n"); return 1; }
++        std::vector<uint64_t> gens = residual_generators(L, *A);
++        if (rank2(gens) != 21) { fprintf(stderr, "rank != 21\n"); return 1; }
++        fprintf(fo, "%zu", cls);
++        for (uint64_t g : gens) fprintf(fo, " %014llx", (unsigned long long)g);
++        fprintf(fo, "\n");
++        cnt++;
++    }
++    fclose(fi); fclose(fo);
++    printf("dgens: %lld hits -> %s\n", cnt, argv[3]);
++    return 0;
++}
++
+ static int cmd_stats(int argc, char** argv) {
+     if (argc < 3) return 1;
+     std::vector<Rec> v = read_classes(argv[2]);
+@@ -1245,6 +1325,8 @@
+     if (mode == "gates") return cmd_gates(argc, argv);
+     if (mode == "canon") return cmd_canon(argc, argv);
+     if (mode == "stats") return cmd_stats(argc, argv);
++    if (mode == "mass") return cmd_mass(argc, argv);
++    if (mode == "dgens") return cmd_dgens(argc, argv);
+     if (mode == "selftest") return cmd_selftest();
+     fprintf(stderr, "unknown mode %s\n", mode.c_str());
+     return 1;

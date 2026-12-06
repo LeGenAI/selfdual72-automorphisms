@@ -1,0 +1,21 @@
+c04_k4: |Z|=288; 120 code images and 120 first-stage images checked
+c04_k4: 256 satisfying first-stage assignments, 8 orbits of Z (semantic action); klein_search representatives: 8 -> agree
+c16_k2: |Z|=36; 72 code images and 72 first-stage images checked
+c16_k2: 256 satisfying first-stage assignments, 32 orbits of Z (semantic action); klein_search representatives: 32 -> agree
+c21_k8: |Z|=48; 96 code images and 96 first-stage images checked
+c21_k8: 256 satisfying first-stage assignments, 20 orbits of Z (semantic action); klein_search representatives: 20 -> agree
+c24_k2: |Z|=288; 120 code images and 120 first-stage images checked
+c24_k2: 256 satisfying first-stage assignments, 8 orbits of Z (semantic action); klein_search representatives: 8 -> agree
+c26_k2: |Z|=36; 72 code images and 72 first-stage images checked
+c26_k2: 256 satisfying first-stage assignments, 32 orbits of Z (semantic action); klein_search representatives: 32 -> agree
+c22_k2: |Z|=240; 120 code images and 120 first-stage images checked
+c22_k2: 2 satisfying first-stage assignments, 1 orbits of Z (semantic action); klein_search representatives: 1 -> agree
+c34_k4: |Z|=64; 120 code images and 120 first-stage images checked
+c34_k4: 4 satisfying first-stage assignments, 3 orbits of Z (semantic action); klein_search representatives: 3 -> agree
+c01_k2: |Z|=8; 16 code images and 16 first-stage images checked
+c01_k2: 1064 satisfying first-stage assignments, 266 orbits of Z (semantic action); klein_search representatives: 266 -> agree
+c41_k0: |Z|=2; 4 code images and 4 first-stage images checked
+c41_k0: 1324 satisfying first-stage assignments, 1324 orbits of Z (semantic action); klein_search representatives: 1324 -> agree
+c40_k0: |Z|=128; 120 code images and 120 first-stage images checked
+c40_k0: empty first stage
+DONE

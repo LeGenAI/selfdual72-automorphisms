@@ -1,0 +1,3 @@
+class data/cls/c04_k4.cls: n=36 r=10 p=8 a=19 one_pos=8 words=5976 (first stage 9) |Z|=288 dimN_S=17
+stage1: assignments=2^19 satisfying=256 representatives=8 orbit-size-sum=256 OK  (0.0s)
+order chosen from 4 sample first stages: 232 ff 157 b 12 40 1 100 20 2 

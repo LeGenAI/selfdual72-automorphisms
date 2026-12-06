@@ -1,0 +1,3 @@
+{"claim": "the unique class with A8 = 2277 (A10 = 0) is the F4-span of the extended binary Golay code",
+ "golay_generator": "cyclic QR code of length 23 with g(x) = 1 + x^2 + x^4 + x^5 + x^6 + x^10 + x^11, extended by parity; binary minimum weight 8 checked over all 4095 nonzero words",
+ "canonical_key_prefix": "304bcb53784d4fbf8e0cbf1d45a21449", "record_index": 26923788, "aut": 734469120, "A8": 2277}

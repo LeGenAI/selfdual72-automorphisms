@@ -1,0 +1,10 @@
+2026-11-19_11:39:23 START processes=8 entries=13485816 blocks=6743 block_size=2000 range=0..6742 order=down host=apple-m5-pro
+2026-11-22_18:53:29 note: the Apple M5 Pro machine stopped after 2026-11-21 02:46 (last writes to tmp/) and rebooted 2026-11-22 18:20 into macOS 27.3; blocks 6742..6286 (457) were finished; restarted with the same command, blocks 6285..6278 rerun from the start (their partial tmp files are overwritten)
+2026-11-22_18:53:29 START processes=8 entries=13485816 blocks=6743 block_size=2000 range=0..6742 order=down host=apple-m5-pro
+2026-11-24_14:41:53 note: PAUSED by user request (SIGSTOP to the 8 order3_check processes; nothing killed). Resume: pkill -CONT -x order3_check. Blocks in progress keep their partial output; their seconds= figures will include the pause.
+2026-11-24_14:55:14 note: RESUMED by user request (SIGCONT)
+2026-11-27_09:38:30 note: PAUSED by user request before moving the Apple M5 Pro machine (SIGSTOP to the 8 order3_check processes, blocks 5030..5037 in progress; nothing killed). Resume without reboot: pkill -CONT -x order3_check. After a reboot or shutdown: nohup caffeinate -i ./master.sh 8 0 6742 down >> logs/master.out 2>&1 &  (finished blocks are skipped; blocks 5030..5037 are redone)
+2026-11-29_21:17:10 note: RESUMED by user request (SIGCONT, 2026-11-29); the Apple M4 Max machine joins from block 0 upward
+2026-11-29_21:21:36 note: SKIP_BELOW=3401 - blocks 0..3400 are run on the Apple M4 Max machine (SKIP_ABOVE=3400 there); the boundary may be moved while neither machine has reached it
+2026-11-29_21:29:16 note: boundary moved, SKIP_BELOW 3401 -> 2912 (Apple M4 Max 17.0 blocks/h, Apple M5 Pro 12.4; Apple M4 Max SKIP_ABOVE = 2911)
+2026-11-29_22:32:03 note: STOPPED by user decision (the second run is not needed in full; partial independent check). Finished blocks kept; restart: nohup caffeinate -i ./master.sh 8 0 6742 down >> logs/master.out 2>&1 &

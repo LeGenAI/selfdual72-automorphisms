@@ -1,0 +1,20 @@
+q48: rank 24 doubly even, self-dual, minimum weight 12
+q48 invariant under x+1, 4x, -1/x (generators of PSL(2,47))
+involutions in PSL(2,47): 1081
+involutions commuting with sigma (other than sigma): 24
+Klein four groups containing sigma: 12
+V4 with tau=(2, 16, 0, 20, 5, 4)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=256 hash(D,tau)=N60eaf3dc 402c897f 291e7880
+  class q48_V4_0: r=6 a=10 one_pos=-1 words=707; q48 form x=3b0 M=17,5,1f,3c,2d,38
+V4 with tau=(3, 24, 27, 0, 18, 41)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=384 hash(D,tau)=N5ab6f4e5 2d596e0a 2f275467
+  class q48_V4_1: r=7 a=4 one_pos=5 words=723; q48 form x=b M=29,40,34,39,4c,6d,32
+V4 with tau=(5, 32, 43, 6, 9, 0)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=256 hash(D,tau)=N60eaf3dc 402c897f 291e7880
+V4 with tau=(26, 34, 4, 11, 2, 12)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=256 hash(D,tau)=N60eaf3dc 402c897f 291e7880
+V4 with tau=(13, 21, 30, 12, 25, 40)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=384 hash(D,tau)=N5ab6f4e5 2d596e0a 2f275467
+V4 with tau=(15, 42, 8, 35, 31, 36)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=384 hash(D,tau)=N5ab6f4e5 2d596e0a 2f275467
+V4 with tau=(44, 2, 1, 36, 22, 14)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=256 hash(D,tau)=N60eaf3dc 402c897f 291e7880
+V4 with tau=(19, 15, 39, 10, 24, 7)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=384 hash(D,tau)=N5ab6f4e5 2d596e0a 2f275467
+V4 with tau=(21, 18, 7, 37, 19, 17)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=384 hash(D,tau)=N5ab6f4e5 2d596e0a 2f275467
+V4 with tau=(32, 28, 33, 41, 29, 46)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=256 hash(D,tau)=N60eaf3dc 402c897f 291e7880
+V4 with tau=(24, 31, 11, 46, 38, 39)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=384 hash(D,tau)=N5ab6f4e5 2d596e0a 2f275467
+V4 with tau=(29, 26, 14, 27, 44, 33)...: |Aut(D)|=138240 d(D)=6 dim D^tau=None |Z|=256 hash(D,tau)=N60eaf3dc 402c897f 291e7880
+classes of (D, tau-bar) from Klein four groups of PSL(2,47) containing sigma: 2

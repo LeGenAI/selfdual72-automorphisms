@@ -1,0 +1,13 @@
+# built programs
+bin/
+# work directories of the quick checks
+work/
+_quick_work/
+# large data and third-party files (see LARGE_DATA.md in each folder)
+large_data/
+data/large/
+external/
+# Python and macOS
+__pycache__/
+*.pyc
+.DS_Store

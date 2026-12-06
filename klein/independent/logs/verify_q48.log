@@ -1,0 +1,8 @@
+q48_V4_0: r=6, solutions without symmetry 128, at the orbit representative 8
+  q48's own form among the solutions: True
+  128 forms: doubly-even self-dual [48,24,12], A12=17296
+  images under Z of the 8 representative solutions: 128 forms, equal to the full set: True
+q48_V4_1: r=7, solutions without symmetry 192, at the orbit representative 96
+  q48's own form among the solutions: True
+  192 forms: doubly-even self-dual [48,24,12], A12=17296
+  images under Z of the 96 representative solutions: 192 forms, equal to the full set: True

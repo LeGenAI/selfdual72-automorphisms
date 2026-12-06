@@ -1,0 +1,32 @@
+{
+  "phase": "H22_ALL_DISTANCES_COMPLETE",
+  "created": 1788797570.4495218,
+  "field": 4,
+  "duality": "Hermitian",
+  "length": 22,
+  "equivalence": "linear monomial; Frobenius conjugates counted separately",
+  "classification_complete": true,
+  "d4_classification_complete": true,
+  "d6_classification_complete": true,
+  "counts_by_distance": {
+    "4": 197282,
+    "6": 377014,
+    "2": 3427,
+    "8": 723
+  },
+  "total_classes": 578446,
+  "target_mass": "4674627210894999765441323226884370171",
+  "counted_mass": "4674627210894999765441323226884370171",
+  "remaining_mass": "0",
+  "A6_weighted_remainder": "0",
+  "A6_squared_weighted_remainder": "0",
+  "baseline_certificate_sha256": "0ae3f32b4bdc95b7ad4141f5f59d3409687f6de36b751052d3b22299dffd6dda",
+  "baseline_database_sha256": "2438ac9937b34171b9935ebd6cd17bd7e8531ac395a44a2b58eb80f9a9083754",
+  "additions_sha256": "e59eb346441c88736a7d154001bbde69b83ec62a2849aaaff3573a8e1b40dd8f",
+  "independent_magma_five_pass": true,
+  "independent_native_five_orders_pass": true,
+  "five_mutually_inequivalent_and_disjoint_from_baseline": true,
+  "final_worker_union_replay_pass": true,
+  "moment_count_cases": 578441,
+  "conjugate_targets_checked": 122515
+}

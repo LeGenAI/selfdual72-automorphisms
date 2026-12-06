@@ -1,0 +1,6 @@
+class data/cls_ord/c21_k8.cls: n=36 r=10 p=8 a=19 one_pos=7 words=5976 (first stage 9) |Z|=48 dimN_S=17
+stage1: assignments=2^19 satisfying=256 representatives=20 orbit-size-sum=256 OK  (0.0s)
+stage2: processed=20 of 20  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (1.2s)
+nodes per level: 20 4720 279462 3722075 8534274 1634408 11922 0 0 0 0
+tests=178709760
+RESULT data/cls_ord/c21_k8.cls solutions=0 complete=yes time=1.3

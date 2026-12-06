@@ -1,0 +1,6 @@
+preps_nb/F22_c2.txt: n=36 K=18 d=16; words of F below weight 16: {8: 289, 10: 1632, 12: 10387, 14: 28288}; constraint words (one per tbar-orbit): 20472
+  point 0 (equations hold): C self-orthogonal, doubly even: True; 20472 constraints agree with the direct minimum weights (285 violated)
+  point 1 (equations hold): C self-orthogonal, doubly even: True; 20472 constraints agree with the direct minimum weights (297 violated)
+  point 2 (equations hold): C self-orthogonal, doubly even: True; 20472 constraints agree with the direct minimum weights (305 violated)
+  point 3 (arbitrary): C self-orthogonal, doubly even: False; 20472 constraints agree with the direct minimum weights (1862 violated)
+all 4 points agree: 79139 satisfied and 2749 violated constraint evaluations

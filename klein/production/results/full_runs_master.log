@@ -1,0 +1,19 @@
+2026-11-10 15:46:55 F24_c0: order/export/check
+2026-11-10 15:47:03 F24_c0: checks passed (points: 100 random points, violated cosets agree in every case (mean 184.2 violated cosets per point) level sizes: 16 assignments agree, 0 disagree ); start 2^25 assignments
+2026-11-10 16:00:34 F24_c0: finished chunks 64/64 solutions 0
+2026-11-10 16:00:34 F4_c7: order/export/check
+2026-11-10 16:00:43 F4_c7: checks passed (points: 100 random points, violated cosets agree in every case (mean 182.4 violated cosets per point) level sizes: 16 assignments agree, 0 disagree ); start 2^25 assignments
+2026-11-10 16:36:23 F4_c7: finished chunks 64/64 solutions 0
+2026-11-10 16:36:23 F22_c2: order/export/check
+2026-11-10 16:36:31 F22_c2: checks passed (points: 100 random points, violated cosets agree in every case (mean 192.7 violated cosets per point) ); start 2^11 assignments
+2026-11-10 16:57:57 F22_c2: finished chunks 64/64 solutions 0
+2026-11-10 16:57:57 F21_c7: order/export/check
+2026-11-10 16:58:06 F21_c7: checks passed (points: 100 random points, violated cosets agree in every case (mean 184.2 violated cosets per point) level sizes: 16 assignments agree, 0 disagree ); start 2^25 assignments
+2026-11-10 17:54:45 F21_c7: finished chunks 64/64 solutions 0
+2026-11-10 17:54:45 F26_c2: order/export/check
+2026-11-10 17:54:54 F26_c2: checks passed (points: 100 random points, violated cosets agree in every case (mean 184.2 violated cosets per point) level sizes: 16 assignments agree, 0 disagree ); start 2^25 assignments
+2026-11-10 18:13:07 F26_c2: finished chunks 64/64 solutions 0
+2026-11-10 18:13:07 F16_c0: order/export/check
+2026-11-10 18:13:17 F16_c0: checks passed (points: 100 random points, violated cosets agree in every case (mean 184.3 violated cosets per point) level sizes: 16 assignments agree, 0 disagree ); start 2^24 assignments
+2026-11-10 18:48:55 F16_c0: finished chunks 64/64 solutions 0
+2026-11-10 18:48:55 ALL_FINISHED

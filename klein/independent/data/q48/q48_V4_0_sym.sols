@@ -1,0 +1,9 @@
+SOL x=d0 M=11,3a,10,a,7,2
+SOL x=d0 M=15,1a,1,a,3,0
+SOL x=d0 M=19,1a,10,b,27,10
+SOL x=d0 M=1d,36,13,29,27,1a
+SOL x=d0 M=21,2e,3a,1e,2c,17
+SOL x=d0 M=25,3a,1,1a,a,3
+SOL x=d0 M=29,36,3a,d,26,17
+SOL x=d0 M=2d,2e,13,2b,4,b
+REP x=d0 orbit=16 sols=8

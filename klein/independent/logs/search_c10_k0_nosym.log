@@ -1,0 +1,6 @@
+class data/cls_ord/c10_k0.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=6196 (first stage 84) |Z|=8 dimN_S=17
+stage1: assignments=2^28 satisfying=912 representatives=912 orbit-size-sum=912 (no symmetry)  (1.3s)
+stage2: processed=912 of 912  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.1s)
+nodes per level: 912 46768 258140 6396 52 0 0 0 0 0
+tests=690824
+RESULT data/cls_ord/c10_k0.cls solutions=0 complete=yes time=1.4

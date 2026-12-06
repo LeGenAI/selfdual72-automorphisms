@@ -1,0 +1,7 @@
+first run: 13485816 classes with results (expected 13485816)
+second run: 3459816 lines, 3459816 distinct classes
+pairs compared: 3459816, partner without first-run result: 0
+self-conjugate classes compared directly: 9367
+mismatches: 0
+nonzero lines in second run: [(26923788, 40320, 0)]
+agree = True

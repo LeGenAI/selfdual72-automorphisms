@@ -1,0 +1,2 @@
+2026-11-19_14:00:21 block 6742 HIT
+2026-11-19 18:10 note: the HIT of block 6742 is the line 26923788 40320 0. Class 26923788 is the Golay code tensored with F4 (weight distribution 1, 2277 at 8, ...; its 759 weight-8 supports are binary vectors of the code and span a binary [24,12,8] code). 40320 0 is the control result (same as --matrix golay_f4.txt). No extremal code. Expected; not a find.

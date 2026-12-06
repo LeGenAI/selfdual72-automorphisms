@@ -1,0 +1,4 @@
+SOL x=3c6da5d M=175,aa,a9,c6,31,1b7,9,ae,21
+REP x=3c6da5d orbit=1 sols=1
+SOL x=7202842 M=12a,9b,130,a3,1c6,18d,190,17a,1f5
+REP x=7202842 orbit=1 sols=1

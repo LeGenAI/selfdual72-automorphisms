@@ -1,0 +1,9 @@
+c01_k2_s1: 2 solutions, x = 2265b1f and f441ba1; second = first + eps_T modulo N: True
+c01_k2_s2: 2 solutions, x = 229aa29 and f4bea97; second = first + eps_T modulo N: True
+c04_k4_s6: 2 solutions, x = 101 and afb8; second = first + eps_T modulo N: True
+c21_k8_s5: 2 solutions, x = e541 and 646b4; second = first + eps_T modulo N: True
+c22_k2_s8: 2 solutions, x = 3ae and 4f8; second = first + eps_T modulo N: True
+c23_k0_s4: 2 solutions, x = 3c6da5d and 7202842; second = first + eps_T modulo N: True
+c24_k4_s10: 0 solutions
+c34_k4_s7: 2 solutions, x = 2fa and 58b; second = first + eps_T modulo N: True
+c36_k0_s3: 2 solutions, x = 3ceb3ff and 7d7eb4a; second = first + eps_T modulo N: True

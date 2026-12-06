@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "src2/row_order.py", line 71, in <module>
+    I0 = load(prep); kp, n2, r1 = I0["kp"], I0["n2"], I0["r1"]; NT = 1 << kp
+  File "src2/rowlib.py", line 170, in load
+    s_ = solve(eqs, nv); assert s_ is not None, "equations inconsistent"
+                                ^^^^^^^^^^^^^^
+AssertionError: equations inconsistent

@@ -1,0 +1,6 @@
+class data/cls_ord/c23_k0.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=5940 (first stage 84) |Z|=64 dimN_S=17
+stage1: assignments=2^28 satisfying=2560 representatives=2560 orbit-size-sum=2560 (no symmetry)  (1.8s)
+stage2: processed=2560 of 2560  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.2s)
+nodes per level: 2560 40768 134208 86960 6400 0 0 0 0 0
+tests=883160
+RESULT data/cls_ord/c23_k0.cls solutions=0 complete=yes time=2.0

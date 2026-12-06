@@ -1,0 +1,4 @@
+bin/
+_quick_work/
+__pycache__/
+data/large/

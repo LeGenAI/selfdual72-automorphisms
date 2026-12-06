@@ -1,0 +1,6 @@
+class data/cls_ord/c12_k5.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=5940 (first stage 84) |Z|=32 dimN_S=17
+stage1: assignments=2^28 satisfying=1152 representatives=72 orbit-size-sum=1152 OK  (1.0s)
+stage2: processed=72 of 72  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.0s)
+nodes per level: 72 2074 9085 6444 10 0 0 0 0 0
+tests=49878
+RESULT data/cls_ord/c12_k5.cls solutions=0 complete=yes time=1.0

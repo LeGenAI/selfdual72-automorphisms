@@ -1,0 +1,6 @@
+class data/cls_ord/c27_k2.cls: n=36 r=9 p=9 a=28 one_pos=-1 words=5940 (first stage 84) |Z|=8 dimN_S=17
+stage1: assignments=2^28 satisfying=720 representatives=720 orbit-size-sum=720 (no symmetry)  (1.5s)
+stage2: processed=720 of 720  solutions(at reps)=0  reps-with-solutions=0  solutions-times-orbit=0  (0.1s)
+nodes per level: 720 45442 519972 90824 2912 0 0 0 0 0
+tests=1943868
+RESULT data/cls_ord/c27_k2.cls solutions=0 complete=yes time=1.6

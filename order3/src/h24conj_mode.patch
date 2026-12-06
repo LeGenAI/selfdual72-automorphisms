@@ -1,0 +1,53 @@
+--- hermitian_universal_census.cpp	2026-10-10 17:30:51
++++ hucensus_conj.cpp	2026-11-19 01:06:17
+@@ -2712,6 +2712,42 @@
+     fclose(fi);
+ }
+ 
++// Mode h24conj (added 2026-11-19 for the order-3 search; the classification program itself is unchanged):
++// for every record of classes.bin (shard), the canonical key of the Frobenius conjugate code.  Output records:
++// index u32 LE, key[16].  The conjugate must have the same group order; for every 256th record the stored key of
++// the code itself is recomputed and compared.
++static void run_h24conj(const char *inpath, const char *outpath, int shard, int nshards, long long limit) {
++    if (Q != 4) { fprintf(stderr, "needs --q 2\n"); exit(2); }
++    FILE *fi = fopen(inpath, "rb"); FILE *fo = fopen(outpath, "wb");
++    if (!fi || !fo) { fprintf(stderr, "io error\n"); exit(2); }
++    const int n = 24, k = 12;
++    unsigned char rec[93];
++    std::vector<u8> G(k * n), H(k * n);
++    long long idx = 0, done = 0, checked = 0, selfc = 0;
++    while (fread(rec, 1, 93, fi) == 93) {
++        long long my = idx++;
++        if (my % nshards != shard) continue;
++        for (int e = 0; e < k * n; e++) { G[e] = (rec[21 + e / 4] >> (2 * (e % 4))) & 3; H[e] = CONJ[G[e]]; }
++        Canon cf = canonical_form(H, k, n, 8);
++        uint32_t au; memcpy(&au, rec + 16, 4);
++        if ((uint32_t)std::stoul(cf.aut) != au || cf.dmin != rec[20]) { fprintf(stderr, "h24conj: aut/d mismatch at record %lld\n", my); exit(12); }
++        unsigned char key[16];
++        for (int i = 0; i < 16; i++) key[i] = (unsigned char)std::stoi(cf.key.substr(2 * i, 2), nullptr, 16);
++        if (!memcmp(key, rec, 16)) selfc++;
++        if (done % 256 == 0) {
++            Canon c0 = canonical_form(G, k, n, 8);
++            for (int i = 0; i < 16; i++) if ((unsigned char)std::stoi(c0.key.substr(2 * i, 2), nullptr, 16) != rec[i]) { fprintf(stderr, "h24conj: stored key not reproduced at record %lld\n", my); exit(13); }
++            checked++;
++        }
++        uint32_t id = (uint32_t)my;
++        fwrite(&id, 4, 1, fo); fwrite(key, 1, 16, fo);
++        done++;
++        if (limit && done >= limit) break;
++    }
++    fclose(fo); fclose(fi);
++    fprintf(stderr, "h24conj shard %d records %lld self-conjugate %lld stored keys rechecked %lld\n", shard, done, selfc, checked);
++}
++
+ int main(int argc, char **argv) {
+     if (argc < 2) { fprintf(stderr, "mode?\n"); return 2; }
+     std::string mode = argv[1];
+@@ -2755,6 +2791,7 @@
+     else if (mode == "h24") run_h24(in, seed);
+     else if (mode == "h24exh") run_h24(in, seed, true);
+     else if (mode == "h24stats") run_h24stats(in, shard, nshards, d0);
++    else if (mode == "h24conj") run_h24conj(in, out, shard, nshards, samples);
+     else if (mode == "randomfile") run_random_file(in, rn, rk, d0, samples ? samples : 2000, 1000000000000LL, seed);
+     else if (mode == "seed2") {
+         // the length-2 Hermitian self-dual code span(1, c), c c^q = -1

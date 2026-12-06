@@ -1,0 +1,15 @@
+# built programs (make)
+production/c22_row
+production/c22_row_g
+independent/klein_search
+independent/klein_search_v2
+independent/codecheck
+# links made by "make run-layout" for the original run scripts
+production/src2
+production/src3
+# work directories of the quick checks and of reruns, the fetched third-party file, large data
+work/
+large_data/
+codes/external/
+__pycache__/
+*.pyc

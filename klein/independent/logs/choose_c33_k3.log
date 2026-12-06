@@ -1,0 +1,3 @@
+class data/cls/c33_k3.cls: n=36 r=10 p=8 a=19 one_pos=8 words=5976 (first stage 9) |Z|=24 dimN_S=17
+stage1: assignments=2^19 satisfying=0 representatives=0 orbit-size-sum=0 OK  (0.0s)
+no first-stage assignment; no order needed

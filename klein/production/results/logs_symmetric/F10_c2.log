@@ -1,0 +1,25 @@
+n=36 K=18 variables 73, equations rank 9 (18 given + first-stage consequences), first stage 39 (natural part 28), below 25; wF 9, A 0, E 9; first-stage constraints leave an affine space: False
+new unknowns per row of T': [8, 7, 4, 1, 4, 1, 0, 0, 0]
+constraints used: 6196 by weight {8: 149, 10: 816, 12: 5231} | first-stage only (coset 0): 84
+first-stage samples: 0 valid of 300000 random assignments; 4 arbitrary ones added
+4 samples; mean log2 density per coset: min -3.75 median -0.52; total -334.1 bits (4.0 s)
+greedy order (coset, new unknowns, log2 branching): [(75, 4, np.float64(0.98)), (128, 5, np.float64(0.95)), (1, 6, np.float64(-1.76)), (198, 2, np.float64(-9.04)), (14, 4, np.float64(-20.38)), (46, 2, np.float64(-26.36)), (267, 1, np.float64(-41.24)), (53, 1, np.float64(-81.53)), (30, 0, np.float64(-130.72))]
+  default order, sample 0: nodes 1.04e+03 tests 3.65e+04 levels [(8, 134, 256), (7, 586, 21158), (4, 317, 13269), (1, 1, 1767), (4, 0, 29)]
+  default order, sample 1: nodes 4.74e+03 tests 1.12e+05 levels [(8, 155, 256), (7, 1754, 25841), (4, 2749, 64751), (1, 87, 18252), (4, 0, 2583)]
+  default order, sample 2: nodes 6.17e+03 tests 1.24e+05 levels [(8, 146, 256), (7, 2875, 23936), (4, 3098, 83944), (1, 46, 14867), (4, 2, 1474), (1, 0, 6)]
+  default order, sample 3: nodes 1.04e+03 tests 2.38e+04 levels [(8, 76, 256), (7, 231, 10642), (4, 715, 8642), (1, 14, 3743), (4, 0, 503)]
+n=36 K=18 variables 73, equations rank 9 (18 given + first-stage consequences), first stage 39 (natural part 28), below 25; wF 9, A 0, E 9; first-stage constraints leave an affine space: False
+new unknowns per row of T': [4, 5, 6, 2, 4, 2, 1, 1, 0]
+constraints used: 6196 by weight {8: 149, 10: 816, 12: 5231} | first-stage only (coset 0): 84
+  greedy order, sample 0: nodes 15 tests 1.17e+03 levels [(4, 6, 16), (5, 8, 267), (6, 1, 882), (2, 0, 6)]
+  greedy order, sample 1: nodes 10 tests 580 levels [(4, 1, 16), (5, 4, 44), (6, 5, 490), (2, 0, 30)]
+  greedy order, sample 2: nodes 8 tests 495 levels [(4, 5, 16), (5, 2, 249), (6, 1, 226), (2, 0, 4)]
+  greedy order, sample 3: nodes 0 tests 16 levels [(4, 0, 16)]
+done (6.3 s)
+n=36 K=18 variables 73, equations rank 9 (18 given + first-stage consequences), first stage 39 (natural part 28), below 25; wF 9, A 0, E 9; first-stage constraints leave an affine space: False
+new unknowns per row of T': [4, 5, 6, 2, 4, 2, 1, 1, 0]
+constraints used: 6196 by weight {8: 149, 10: 816, 12: 5231} | first-stage only (coset 0): 84
+wrote out2/F10_c2.tab levels [4, 5, 6, 2, 4, 2, 1, 1, 0]
+centraliser order 8; 16 affine maps (8 distinct on the natural part, dimension 28 of 39); checks passed (25 constraint-invariance images); wrote out2/F10_c2.grp (2.3 s)
+points: 60 random points, violated cosets agree in every case (mean 158.4 violated cosets per point)
+level sizes: 12 assignments agree, 0 disagree
