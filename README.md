@@ -106,5 +106,7 @@ that rest on a recorded summary. None of them affects a statement of the paper.
 
 ## Licence
 
-The programs and data of this repository are released under the Apache License 2.0 (see [`LICENSE`](LICENSE)). nauty
-and Traces are by B. D. McKay and A. Piperno and are not included.
+Copyright 2026 Jae-Hyun Baek and Jon-Lark Kim.
+
+The programs and data of this repository are released under the Apache License 2.0 (see [`LICENSE`](LICENSE) and
+[`NOTICE`](NOTICE)). nauty and Traces are by B. D. McKay and A. Piperno and are not included.
